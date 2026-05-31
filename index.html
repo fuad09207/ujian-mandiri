@@ -1,0 +1,1280 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tryout Ujian Mandiri UNS - Sistem UTUL</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- KaTeX CSS & JS for Real-Time Formula Rendering -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col justify-between">
+
+    <!-- HEADER -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-40 px-4 py-3 shadow-sm">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="bg-indigo-600 p-2 rounded-lg text-white">
+                    <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+                </div>
+                <div>
+                    <h1 class="font-extrabold text-base md:text-xl text-slate-900 tracking-tight">
+                        Simulasi Ujian Mandiri <span class="text-indigo-600">UNS byFuad</span>
+                    </h1>
+                    <p class="text-xs text-slate-500 hidden sm:block">Sistem Seleksi Mandiri Universitas Sebelas Maret</p>
+                </div>
+            </div>
+            <span class="bg-indigo-50 text-indigo-700 text-xs font-bold px-3 py-1.5 rounded-lg border border-indigo-100">
+                140 Soal Unik Terverifikasi
+            </span>
+        </div>
+    </header>
+
+    <!-- MAIN CONTAINER -->
+    <main class="flex-grow max-w-7xl w-full mx-auto p-4 flex flex-col justify-center">
+
+        <!-- LANDING PAGE -->
+        <section id="screen-landing" class="max-w-4xl mx-auto w-full py-6 md:py-12">
+            <div class="text-center mb-10">
+                <span class="bg-indigo-100 text-indigo-800 text-xs font-semibold px-3 py-1.5 rounded-full uppercase tracking-wider">
+                    Sistem Ujian Tulis Resmi (140 Soal)
+                </span>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-slate-900 mt-4 tracking-tight leading-tight">
+                    Tryout Ujian Mandiri UNS <br class="hidden md:block"/>Semangat untuk menjadi SEMAR MUDA 2026!
+                </h2>
+                <p class="text-slate-600 mt-4 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
+                    Materi diimpor langsung secara akurat dari file latihanmu. Sistem terbagi atas 
+                    <span class="font-semibold text-indigo-600">2 Blok Besar @90 Menit</span> dengan total 140 soal bebas duplikat.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                <!-- Sesi Blok 1 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center space-x-3 mb-3">
+                            <div class="bg-indigo-50 text-indigo-600 p-3 rounded-xl">
+                                <i data-lucide="brain" class="w-6 h-6"></i>
+                            </div>
+                            <h3 class="font-bold text-slate-900 text-lg">Blok 1: TKDA</h3>
+                        </div>
+                        <p class="text-xs text-slate-500 leading-relaxed mb-4">
+                            Mengukur kemampuan kognitif dasar akademis individu yang diperlukan untuk studi tinggi di UNS.
+                        </p>
+                        <ul class="text-xs text-slate-600 space-y-2 mb-4 font-semibold">
+                            <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-4 h-4 text-indigo-500"></i> Verbal (1-30), Numerik (31-50), & Figural (51-70)</li>
+                            <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-4 h-4 text-indigo-500"></i> 20 Soal Figural Berbasis Vektor Gambar Scribd</li>
+                            <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-4 h-4 text-indigo-500"></i> Durasi Sesi: 90 Menit Mandiri</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Sesi Blok 2 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center space-x-3 mb-3">
+                            <div class="bg-emerald-50 text-emerald-600 p-3 rounded-xl">
+                                <i data-lucide="book-open" class="w-6 h-6"></i>
+                            </div>
+                            <h3 class="font-bold text-slate-900 text-lg">Blok 2: Penalaran & Literasi</h3>
+                        </div>
+                        <p class="text-xs text-slate-500 leading-relaxed mb-4">
+                            Mengukur kemampuan analisis teks bahasa serta penerapan konsep matematis praktis secara terpadu.
+                        </p>
+                        <ul class="text-xs text-slate-600 space-y-2 mb-4 font-semibold">
+                            <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> B. Indonesia (71-100 / 30 Soal Teks Cerita Panjang)</li>
+                            <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> B. Inggris (101-120 / 20 Soal Teks Cerita Panjang)</li>
+                            <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> Penalaran Matematika Premium (121-140 / 20 Soal)</li>
+                            <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> Durasi Gabungan: 90 Menit (Latih Prioritas Waktu)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tombol Mulai -->
+            <div class="text-center mt-8">
+                <button onclick="startSimulation()" class="w-full sm:w-auto inline-flex items-center justify-center space-x-3 bg-indigo-600 hover:bg-indigo-700 text-white font-bold px-10 py-4 rounded-xl shadow-lg shadow-indigo-100 transition">
+                    <span>Mulai Ujian Mandiri UNS</span>
+                    <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- EXAM MAIN SCREEN -->
+        <section id="screen-exam" class="hidden w-full max-w-7xl mx-auto flex flex-col lg:flex-row gap-6">
+            <div class="flex-grow lg:w-3/4 flex flex-col gap-4">
+                
+                <!-- Status Bar -->
+                <div class="bg-white border border-slate-200 rounded-xl p-4 flex flex-wrap gap-4 items-center justify-between shadow-sm">
+                    <div class="flex items-center space-x-3">
+                        <span id="current-block-badge" class="bg-amber-100 text-amber-800 text-xs font-bold px-3 py-1.5 rounded-full border border-amber-200">Blok 1: TKDA</span>
+                        <span id="subtest-inner-badge" class="bg-indigo-100 text-indigo-800 text-xs font-bold px-2 py-1 rounded-full">Subtes</span>
+                        <span id="question-progress-text" class="text-slate-500 text-sm font-medium">Soal 0 dari 140</span>
+                    </div>
+                    <div class="flex items-center space-x-2 bg-rose-50 text-rose-600 px-4 py-2 rounded-lg font-bold border border-rose-100">
+                        <i data-lucide="clock" class="w-4 h-4"></i>
+                        <span id="exam-timer" class="font-mono text-base tracking-wider">90:00</span>
+                    </div>
+                </div>
+
+                <!-- Konten Utama Soal -->
+                <div class="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 shadow-sm flex-grow min-h-[400px] flex flex-col justify-between">
+                    <div>
+                        <!-- Teks Cerita Panjang -->
+                        <div id="exam-passage-container" class="hidden mb-6 bg-slate-50 border border-slate-200 p-5 rounded-xl max-h-[250px] overflow-y-auto custom-scrollbar">
+                            <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block mb-2">Wacana Teks Bacaan</span>
+                            <div id="exam-passage-text" class="text-sm text-slate-700 leading-relaxed space-y-3 whitespace-pre-wrap font-medium"></div>
+                        </div>
+
+                        <!-- Gambar / Diagram Pendukung (Kategori Figural / Vektor Scribd) -->
+                        <div id="exam-diagram-container" class="hidden mb-6 flex justify-center items-center"></div>
+
+                        <!-- Soal Text -->
+                        <div class="mb-6">
+                            <span class="text-xs font-bold text-slate-400 uppercase tracking-widest block mb-1">Pertanyaan</span>
+                            <div id="exam-question-text" class="text-base md:text-lg text-slate-800 font-bold leading-relaxed whitespace-pre-wrap"></div>
+                        </div>
+
+                        <!-- Pilihan Jawaban -->
+                        <div class="mb-8">
+                            <span class="text-xs font-bold text-slate-400 uppercase tracking-widest block mb-3">Pilihan Jawaban</span>
+                            <div id="exam-options-container" class="grid grid-cols-1 gap-3"></div>
+                        </div>
+                    </div>
+
+                    <!-- Tombol Navigasi Bawah -->
+                    <div class="border-t border-slate-100 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+                        <button onclick="prevQuestion()" id="btn-prev" class="w-full sm:w-auto flex items-center justify-center space-x-2 px-5 py-3 rounded-xl border border-slate-200 text-slate-700 font-semibold hover:bg-slate-50 transition">
+                            <i data-lucide="chevron-left" class="w-5 h-5"></i>
+                            <span>Sebelumnya</span>
+                        </button>
+                        <button onclick="toggleDoubtful()" id="btn-doubt" class="w-full sm:w-auto flex items-center justify-center space-x-2 px-5 py-3 rounded-xl border border-orange-200 bg-orange-50 hover:bg-orange-100 text-orange-700 font-semibold transition">
+                            <i data-lucide="help-circle" class="w-5 h-5"></i>
+                            <span id="doubt-text">Ragu-Ragu</span>
+                        </button>
+                        <button onclick="nextQuestion()" id="btn-next" class="w-full sm:w-auto flex items-center justify-center space-x-2 px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold transition">
+                            <span>Selanjutnya</span>
+                            <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Area Kanan: Grid Lembar Jawab & Info Sesi -->
+            <div class="lg:w-1/4 w-full flex flex-col gap-4">
+                <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+                    <h3 class="font-bold text-slate-900 mb-1 flex items-center gap-2 text-sm">
+                        <i data-lucide="layout-grid" class="text-indigo-600 w-5 h-5"></i>
+                        Navigasi Ujian
+                    </h3>
+                    <p id="navigation-hint-text" class="text-xs text-slate-400 mb-4">Kamu hanya bisa berpindah nomor di blok ujian aktif.</p>
+
+                    <!-- Seleksi Sub-Subtes (Hanya tampil jika Blok 2 aktif) -->
+                    <div id="subtest-selector-container" class="hidden mb-4">
+                        <label class="block text-xs font-bold text-slate-500 mb-1.5">Lompat Subtes:</label>
+                        <div class="flex flex-col gap-1.5">
+                            <button onclick="switchSubtestFilter('Bahasa Indonesia')" id="sub-filter-indo" class="text-left text-xs p-2.5 rounded-lg bg-indigo-50 text-indigo-700 border border-indigo-200 font-bold transition">
+                                B. Indonesia (Soal 71-100)
+                            </button>
+                            <button onclick="switchSubtestFilter('Bahasa Inggris')" id="sub-filter-inggris" class="text-left text-xs p-2.5 rounded-lg bg-white text-slate-600 border border-slate-200 font-semibold transition">
+                                B. Inggris (Soal 101-120)
+                            </button>
+                            <button onclick="switchSubtestFilter('Penalaran Matematika')" id="sub-filter-pm" class="text-left text-xs p-2.5 rounded-lg bg-white text-slate-600 border border-slate-200 font-semibold transition">
+                                P. Matematika (Soal 121-140)
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Grid Nomor -->
+                    <div id="number-grid" class="grid grid-cols-5 gap-1.5 max-h-[250px] overflow-y-auto custom-scrollbar p-1"></div>
+
+                    <!-- Ringkasan Statistik -->
+                    <div class="mt-6 pt-4 border-t border-slate-100 grid grid-cols-3 gap-2 text-center text-[10px] sm:text-xs">
+                        <div class="bg-indigo-50 p-2 rounded-lg text-indigo-700 font-semibold">
+                            <div id="status-done-count" class="text-base sm:text-lg">0</div>
+                            Dijawab
+                        </div>
+                        <div class="bg-orange-50 p-2 rounded-lg text-orange-700 font-semibold">
+                            <div id="status-doubt-count" class="text-base sm:text-lg">0</div>
+                            Ragu
+                        </div>
+                        <div class="bg-slate-100 p-2 rounded-lg text-slate-600 font-semibold">
+                            <div id="status-remaining-count" class="text-base sm:text-lg font-bold">140</div>
+                            Sisa
+                        </div>
+                    </div>
+
+                    <!-- Tombol Selesaikan Blok -->
+                    <button onclick="finishBlockPrompt()" class="w-full mt-5 bg-rose-50 hover:bg-rose-100 text-rose-600 font-bold py-3 px-4 rounded-xl transition flex items-center justify-center gap-2 text-sm border border-rose-100">
+                        <i data-lucide="flag" class="w-4 h-4"></i>
+                        <span id="finish-block-btn-text">Selesaikan Blok 1</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESULT SCREEN -->
+        <section id="screen-result" class="hidden max-w-5xl mx-auto w-full py-6">
+            <div class="text-center mb-8">
+                <span class="bg-green-100 text-green-800 text-xs font-semibold px-3 py-1 rounded-full uppercase">Evaluasi Selesai</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold mt-2">Hasil Evaluasi UM UNS</h2>
+                <p class="text-slate-500 mt-1">Analisis lengkap performa per-blok ujian tulis dan detail pembahasan.</p>
+            </div>
+
+            <!-- Score Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <!-- Rata Rata Score Card -->
+                <div class="bg-gradient-to-br from-indigo-600 to-indigo-800 text-white p-6 rounded-2xl shadow-md text-center flex flex-col justify-center items-center">
+                    <p class="text-indigo-100 text-xs font-semibold uppercase tracking-wider">Skor Hasil Akhir (Sistem UTBK)</p>
+                    <div id="result-average-score" class="text-6xl font-black my-3">0</div>
+                    <div class="bg-indigo-500 bg-opacity-30 px-3 py-1 rounded-full text-xs animate-pulse" id="result-passed-indicator">
+                        Skor Kelulusan Tinggi
+                    </div>
+                </div>
+
+                <!-- Akurasi Soal -->
+                <div class="bg-white border border-slate-200 p-6 rounded-2xl shadow-sm flex flex-col justify-between">
+                    <div>
+                        <h4 class="text-slate-400 text-xs font-bold uppercase tracking-wider mb-2">Statistik Pengerjaan</h4>
+                        <div class="flex items-baseline space-x-1">
+                            <span id="result-correct-count" class="text-3xl font-extrabold text-green-600">0</span>
+                            <span class="text-slate-400">/</span>
+                            <span id="result-total-questions" class="text-lg text-slate-500 font-bold">140</span>
+                            <span class="text-slate-500 text-sm">Soal Benar</span>
+                        </div>
+                    </div>
+                    <div class="mt-4 pt-4 border-t border-slate-100">
+                        <div class="flex justify-between text-xs font-semibold text-slate-500 mb-1">
+                            <span>Akurasi</span>
+                            <span id="result-accuracy-percent">0%</span>
+                        </div>
+                        <div class="w-full bg-slate-100 rounded-full h-2">
+                            <div id="result-accuracy-bar" class="bg-green-500 h-2 rounded-full" style="width: 0%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Durasi Pengerjaan -->
+                <div class="bg-white border border-slate-200 p-6 rounded-2xl shadow-sm flex flex-col justify-between">
+                    <div>
+                        <h4 class="text-slate-400 text-xs font-bold uppercase tracking-wider mb-2">Durasi Pengerjaan</h4>
+                        <div class="flex items-center space-x-2 text-slate-700 mt-2">
+                            <i data-lucide="clock" class="text-indigo-500 w-8 h-8"></i>
+                            <div>
+                                <span id="result-time-taken" class="text-2xl font-extrabold">0 Menit</span>
+                                <p class="text-xs text-slate-400">Waktu pengerjaan keseluruhan</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Per Subtest Score Breakdown -->
+            <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm mb-8">
+                <h3 class="text-lg font-bold text-slate-900 mb-4">Rincian Performa Per-Blok & Subtes</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4" id="result-subtest-breakdown"></div>
+            </div>
+
+            <!-- Review & Pembahasan Title -->
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-4 mt-12">
+                <div>
+                    <h3 class="text-2xl font-extrabold text-slate-900">Analisis & Kunci Jawaban</h3>
+                    <p class="text-sm text-slate-500">Evaluasi jawaban Anda dan temukan langkah rumus penyelesaiannya secara ilmiah (Bahasa Indonesia).</p>
+                </div>
+                <!-- Filter Pembahasan -->
+                <div class="flex space-x-2">
+                    <select id="review-filter" onchange="filterReview()" class="bg-white border border-slate-200 rounded-xl px-3 py-2 text-sm text-slate-600 font-semibold focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                        <option value="all">Semua Soal</option>
+                        <option value="correct">Jawaban Benar</option>
+                        <option value="wrong">Jawaban Salah / Kosong</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Container Pembahasan -->
+            <div id="review-list-container" class="space-y-6"></div>
+
+            <div class="mt-12 text-center flex flex-col sm:flex-row justify-center gap-4">
+                <button onclick="restartSimulation()" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold px-8 py-3 rounded-xl shadow-md transition">
+                    Ulangi Simulasi
+                </button>
+                <button onclick="goToLandingPage()" class="bg-slate-200 hover:bg-slate-300 text-slate-800 font-semibold px-8 py-3 rounded-xl transition">
+                    Kembali ke Beranda
+                </button>
+            </div>
+        </section>
+
+        <!-- Custom Confirmation Modal -->
+        <div id="custom-confirm-modal" class="hidden fixed inset-0 z-50 bg-slate-900 bg-opacity-50 flex items-center justify-center p-4">
+            <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-xl border border-slate-100">
+                <div class="flex items-center space-x-3 text-amber-600 mb-4">
+                    <i data-lucide="alert-triangle" class="w-8 h-8"></i>
+                    <h3 class="text-lg font-bold text-slate-900" id="confirm-title">Konfirmasi</h3>
+                </div>
+                <p class="text-sm text-slate-600 mb-6 leading-relaxed" id="confirm-message">Apakah Anda yakin?</p>
+                <div class="flex justify-end space-x-3">
+                    <button id="confirm-btn-cancel" class="px-4 py-2 rounded-lg text-slate-500 font-semibold hover:bg-slate-50 border border-slate-200 transition">Batal</button>
+                    <button id="confirm-btn-action" class="px-5 py-2 rounded-lg bg-indigo-600 text-white font-bold hover:bg-indigo-700 transition">Selesai</button>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-white border-t border-slate-200 py-6 px-4 mt-12">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center text-xs text-slate-500 gap-4">
+            <p>© 2026 Simulasi UM UNS by Fuad. Seluruh hak cipta dilindungi.</p>
+        </div>
+    </footer>
+
+    <script>
+        // === CORE DATABASES (140 SOAL PENUH - BEBAS DUPLIKASI) ===
+        const PASSAGES_INDO = {
+            "A": `Penerapan sistem kecerdasan buatan (Artificial Intelligence/Al) di ranah akademik perguruan tinggi memicu polarisasi pandangan yang masif di kalangan pendidik dan mahasiswa. Sebagian akademisi memandang bahwa kehadiran Al generator teks mampu mengakselerasi produktivitas penulisan draf ilmiah secara signifikan. Mahasiswa dapat memanfaatkannya untuk menstrukturkan ide mentah, menyusun kerangka berpikir, hingga mempercepat pencarian referensi awal. Proses bimbingan akademis pun dinilai dapat berjalan lebih efisien ketika mahasiswa sudah membawa draf awal yang terstruktur rapi.
+
+Namun, di sisi seberang, para kritikus menyuarakan kekhawatiran mendalam terkait degradasi kompetensi kognitif. Penggunaan Al secara tidak terkontrol dikhawatirkan dapat melumpuhkan daya kritis orisinal, ketajaman analisis, dan kemampuan memecahkan masalah kompleks secara mandiri. Ketergantungan yang berlebihan pada algoritma generatif ditakutkan melahirkan generasi instan yang kehilangan kemampuan dasar menulis akademik, sintesis literatur secara mendalam, serta validasi kebenaran informasi empiris yang krusial bagi kemajuan sains.
+
+Merespons fenomena ini, pihak Universitas Sebelas Maret (UNS) Solo di kampus Kentingan kini tengah memformulasikan panduan etis regulatif. Kebijakan ini dirancang agar keberadaan inovasi digital tetap selaras dengan nilai luhur integritas akademik, orisinalitas karya ilmiah, dan kejujuran ilmiah. UNS berupaya mengintegrasikan Al sebagai alat bantu penguatan (augmentasi) kognitif alih-alih substitusi kecerdasan manusia, demi mempertahankan reputasi institusi sebagai pusat keunggulan ilmiah yang beretika.`,
+            
+            "B": `Kompleksitas struktur sosial dalam tata kehidupan masyarakat Jawa di wilayah Surakarta dan sekitarnya tercermin sangat erat melalui variasi sistem sosiolinguistiknya. Bahasa Jawa bukan sekadar media transmisi pesan fungsional, melainkan juga wadah ekspresi hierarkis yang mengedepankan nilai penghormatan serta pemetaan pranata sosial. Bahasa ini mencerminkan falsafah mendalam tentang bagaimana individu menempatkan diri di tengah komunitas secara harmonis dan penuh rasa hormat.
+
+Penerapan tingkat tutur seperti Ngoko, Madya, dan Krama mengharuskan penuturnya untuk senantiasa mengidentifikasi posisi sosial dirinya secara relatif terhadap lawan bicara. Penyesuaian kebahasaan ini didasarkan pada variabel usia, derajat kekerabatan, status jabatan, hingga tingkat keakraban antarpenutur. Kesalahan dalam memilih tingkat tutur tidak hanya dianggap sebagai kekeliruan tata bahasa, melainkan dapat dipandang sebagai cacat sosial atau kurangnya pemahaman etika moral (kurang tata krama).
+
+Walaupun di era modernisasi globalisasi terdapat kecenderungan pergeseran bahasa di mana generasi muda mulai beralih menggunakan bahasa Indonesia ragam santai, pelestarian tata krama berbahasa Jawa tetap dipandang vital. Upaya pewarisan nilai sosiolinguistik ini dianggap sebagai pilar kokoh demi menjaga stabilitas kultural dan perekat harmoni sosial kemasyarakatan di Solo Raya. Integrasi bahasa daerah dalam kurikulum muatan lokal pun digencarkan guna memastikan nilai luhur kesantunan berbahasa tidak tergerus oleh laju modernitas zaman.`,
+            
+            "C": `Pembangunan infrastruktur sistem transportasi publik massal ramah lingkungan di wilayah perkotaan Surakarta, seperti layanan armada bus Batik Solo Trans (BST) dan rute kereta rel bandara Adi Soemarmo, dinilai pengamat sukses menaikkan derajat konektivitas mobilitas warga. Interkoneksi moda transportasi ini dirancang untuk mengurangi kepadatan lalu lintas jalan raya serta menekan emisi gas buang dari kendaraan pribadi di kawasan Solo Raya.
+
+Imbas positif yang dirasakan secara riil tidak hanya berkisar pada efisiensi durasi waktu tempuh perjalanan komuter, melainkan turut menggerakkan gairah kawasan niaga baru di sepanjang koridor pemberhentian halte utama. Sektor UMKM dan pusat perbelanjaan di sekitar simpul transit mendapatkan lonjakan kunjungan konsumen yang signifikan. Konektivitas yang lancar juga mendorong mobilitas pariwisata lokal karena akses antar-titik strategis kota kini jauh lebih terjangkau dan nyaman.
+
+Meskipun demikian, pekerjaan rumah krusial berupa ketepatan integrasi penyesuaian tarif tiket multikoridor serta penataan sarana jalur pejalan kaki (pedestrian) yang layak dan teduh masih mendesak untuk dievaluasi dinas terkait. Langkah ini dinilai mutlak demi menjaga konsistensi minat masyarakat kelas menengah agar bersedia secara sukarela mengalihkan kebiasaan bermobilisasi dari kendaraan pribadi ke moda transportasi massal perkotaan. Tanpa adanya pedestrian yang aman dan integrasi tarif yang efisien, peralihan gaya hidup komuter ini akan sulit berjalan secara berkelanjutan.`,
+
+            "D": `Penerapan analisis besaran vektor memainkan peran sentral dalam merancang struktur mekanis kesetimbangan statis bangunan teknik modern. Di dalam bidang konstruksi jembatan layang atau struktur penahan atap gantung, seluruh gaya fisis yang bekerja harus dianalisis secara presisi menggunakan komponen vektor sumbu mendatar ($x$) dan sumbu tegak ($y$). Perhitungan matematis ini menjadi basis utama bagi insinyur untuk memprediksi ketahanan struktur terhadap beban dinamis seperti kendaraan, angin, dan aktivitas seismik.
+
+Syarat mutlak yang harus terpenuhi agar sistem jembatan berada dalam kondisi diam kokoh (setimbang statis) adalah resultan total gaya ($\Sigma \vec{F}$) and resultan momen gaya torsi harus bernilai nol. Setiap komponen gaya penopang, kabel pancang, dan fondasi beton harus saling meniadakan gaya-gaya destruktif eksternal. Penyimpangan sekecil apa pun dari batas kalkulasi vektor ini dapat mengakibatkan kegagalan struktural fatal yang membahayakan keselamatan umum, seperti runtuhnya jembatan atau deformasi permanen material bangunan.
+
+Oleh karena itu, para insinyur teknik sipil lulusan UNS Solo dibekali pemahaman mendalam mengenai matematika vektor spasial tiga dimensi ($3\text{D}$) serta konsep mekanika kesetimbangan gaya guna menghasilkan rancangan infrastruktur sipil yang andal dan aman digunakan dalam jangka panjang. Kurikulum yang diterapkan menekankan pada penguasaan metode elemen hingga (finite element method) dan analisis numerik berbasis vektor, sehingga para alumni siap menghadapi kompleksitas tantangan infrastruktur nasional yang modern dan berkelanjutan.`,
+
+            "E": `Pertumbuhan sektor industri kreatif di wilayah Solo Raya menunjukkan akselerasi yang sangat menggembirakan dalam kurun lima tahun terakhir. Kehadiran inkubator bisnis terpadu seperti Solo Technopark (STP) dinilai pengamat sukses memicu lahirnya ekosistem inovasi baru di Jawa Tengah. STP berfungsi sebagai pusat pelatihan, riset, dan pengembangan teknologi terapan yang menghubungkan berbagai elemen strategis untuk menciptakan lapangan kerja baru berbasis digital.
+
+STP berperan vital sebagai jembatan sinergi penelitian terapan kampus (akademisi) dengan kebutuhan riil dunia industri. Melalui inkubator bisnis ini, mahasiswa dan masyarakat umum diberikan pelatihan teknologi digital, manajemen keuangan usaha, hingga bantuan penyusunan proposal permodalan skala menengah. Program inkubasi ini terbukti efektif mengakselerasi komersialisasi produk riset perguruan tinggi agar dapat diserap langsung oleh pasar dan industri nasional secara produktif.
+
+Namun, tantangan berupa akses perluasan pasar ekspor dan persaingan ketat ekosistem perdagangan digital internasional masih membayangi pelaku industri kreatif lokal Solo. Diperlukan konsistensi kolaborasi berkelanjutan (sinergitas) dari pihak pemerintah kota, pelaku industri, akademisi kampus UNS Kentingan, serta asosiasi dagang untuk membantu perluasan pasar ekspor industri kreatif ke tingkat global secara masif. Kolaborasi sinergis antar-aktor ini (triple helix) diharapkan mampu membangun daya saing komoditas lokal agar unggul di kancah perdagangan dunia.`
+        };
+
+        const PASSAGES_ENG = {
+            "A": `Academic institutions play a pivotal role in cultivating analytical thinking. Modern higher education frameworks must shift their paradigms from conventional rote memorization toward collaborative project-based learning. When students actively engage in field research, they develop a comprehensive understanding of dynamic societal structures, preparing them to solve complex global challenges.
+
+Traditional systems that rely heavily on standardized testing might evaluate temporary retention of academic data, but they fail to assess the creative problem-solving capability which is heavily demanded in the contemporary professional world. In the era of information abundance, the ability to critically filter, synthesize, and apply knowledge is far more valuable than simply memorizing formulas or facts.
+
+Consequently, reform in university curriculums is not merely an optional upgrade; it is an absolute necessity to ensure graduates' relevance in the rapid era of industrial automation. By integrating interdisciplinary projects, emotional intelligence training, and industrial collaborations, universities can produce adaptive professionals who can navigate future technological disruptions.`,
+            
+            "B": `Solo's cultural heritage tourism has experienced a substantial transformation over the past decade. The revitalization of historical sites, such as the Ngarsopuro night market, Triwindu antique market, and the Keraton Surakarta Palace, has successfully attracted a large influx of domestic and international travelers. This structural shift has not only boosted the regional economy through hotel occupancy and culinary sales but also preserved the indigenous Javanese traditional performing arts.
+
+However, the commercialization of heritage areas must be carefully managed. Excessive commercial tourism could jeopardize the authentic historical atmosphere, lead to cultural dilution, and cause friction among local residents who may feel marginalized by rapid urban changes. It is essential to balance economic development with the preservation of cultural authenticity.
+
+Therefore, local community-based tourism programs must be implemented to preserve Solo's unique identity. By actively involving local neighborhoods in the decision-making process and revenue-sharing models, the city can ensure that tourism serves as an empowering tool for the community rather than a disruptive force, creating a sustainable model for heritage preservation.`,
+
+            "C": `The integration of environmental sustainability programs within universities has become a critical standard worldwide. Universitas Sebelas Maret (UNS) has established various green campus initiatives to reduce carbon emissions and minimize waste. Through the implementation of eco-friendly transport, smart building energy systems, and plastic-free zones in Kentingan campus, the university aims to foster a sustainable lifestyle among students.
+
+These structural changes, however, represent only one side of the sustainability equation. The ultimate success of these green programs relies heavily on active student participation and persistent behavioral changes rather than just top-down policy regulations or technological upgrades. Cultivating ecological mindfulness is a long-term process that requires active advocacy and daily practice.
+
+Without deep personal commitment from the academic community, green technology installations will yield insignificant results in combating climate change on a local scale. UNS continues to develop educational campaigns, waste separation workshops, and student-led environmental forums to ensure that the hardware of sustainability is supported by the software of collective community values.`,
+
+            "D": `The rapid expansion of the digital economy has transformed traditional retail business models in Solo. Micro, Small, and Medium Enterprises (MSMEs) are increasingly adopting digital marketing strategies to reach a broader market beyond Central Java. Digital platforms allow business owners to promote their unique local crafts and culinary products directly to global consumers, eliminating unnecessary intermediaries and significantly reducing operational costs.
+
+However, a significant obstacle remains: many local business owners still lack advanced digital literacy and suffer from a lack of technical skills in managing online stores, optimizing search engines, and securing online transactions. This digital divide prevents local entrepreneurs from fully capitalising on the vast opportunities offered by the global marketplace.
+
+Consequently, the local government, in collaboration with academic experts from Universitas Sebelas Maret, has conducted intensive workshops to bridge this digital gap. These training sessions are essential to empower local entrepreneurs, upgrade their technological competence, and enhance their competitiveness in the highly competitive global e-commerce landscape.`
+        };
+
+        const QUESTIONS = [
+            // ================== BLOK 1: TKDA (SOAL 1 - 70) ==================
+            // Verbal Analogi & Silogisme & Logika (1 - 30)
+            { id: 1, block: 1, subtest: "TKDA Verbal", question: "PASIEN : DOKTER : OBAT =", options: ["Mahasiswa : Dosen : Buku", "Siswa : Guru : Kelas", "Penumpang : Masinis : Kereta", "Nasabah : Teller : Uang", "Pembeli : Kasir : Barang"], correctIndex: 0, explanation: "Pasien butuh bimbingan dokter dengan media obat. Mahasiswa butuh dosen dengan media buku." },
+            { id: 2, block: 1, subtest: "TKDA Verbal", question: "KAMERA : FOTOGRAFER = LUKISAN : ...", options: ["Kuas", "Kanvas", "Pelukis", "Galeri", "Pameran"], correctIndex: 2, explanation: "Kamera dioperasikan fotografer. Lukisan dibuat pelukis." },
+            { id: 3, block: 1, subtest: "TKDA Verbal", question: "KAKAK : ADIK = SIANG : ...", options: ["Malam", "Pagi", "Sore", "Waktu", "Gelap"], correctIndex: 0, explanation: "Hubungan kontras berpasangan: Kakak x Adik, Siang x Malam." },
+            { id: 4, block: 1, subtest: "TKDA Verbal", question: "CEPAT : LAMBAT = HANGAT : ...", options: ["Panas", "Dingin", "Sejuk", "Beku", "Suhu"], correctIndex: 2, explanation: "Lawan kata bertingkat: Cepat x Lambat. Hangat x Sejuk." },
+            { id: 5, block: 1, subtest: "TKDA Verbal", question: "GENTENG : TANAH LIAT = GELAS : ...", options: ["Air", "Kaca", "Plastik", "Pasir Kuarsa", "Sendok"], correctIndex: 3, explanation: "Bahan dasar pembuatan: Genteng dari tanah liat. Gelas kaca dari pasir kuarsa." },
+            { id: 6, block: 1, subtest: "TKDA Verbal", question: "KAMPUS : REKTOR = PROVINSI : ...", options: ["Bupati", "Gubernur", "Walikota", "Camat", "Dekan"], correctIndex: 1, explanation: "Pimpinan wilayah tertinggi: Kampus oleh Rektor. Provinsi oleh Gubernur." },
+            { id: 7, block: 1, subtest: "TKDA Verbal", question: "HUTAN : POHON = ARMADA : ...", options: ["Pelaut", "Kapal", "Lautan", "Pelabuhan", "Jangkar"], correctIndex: 1, explanation: "Hutan terdiri atas kumpulan pohon. Armada terdiri atas kumpulan kapal." },
+            { id: 8, block: 1, subtest: "TKDA Verbal", question: "BAJA : KERAS = KAPAS : ...", options: ["Putih", "Ringan", "Lembut", "Tenun", "Kasur"], correctIndex: 2, explanation: "Sifat fisik utama: Baja keras. Kapas lembut." },
+            { id: 9, block: 1, subtest: "TKDA Verbal", question: "INDONESIA : JAKARTA = AUSTRALIA : ...", options: ["Sydney", "Melbourne", "Canberra", "Brisbane", "Adelaide"], correctIndex: 2, explanation: "Ibu kota negara: Indonesia beribukota Jakarta. Australia beribukota Canberra." },
+            { id: 10, block: 1, subtest: "TKDA Verbal", question: "MIKROSKOP : BAKTERI = TELESKOP : ...", options: ["Virus", "Sel", "Bintang", "Atom", "Kaca"], correctIndex: 2, explanation: "Alat pengamat: Mikroskop mengamati bakteri. Teleskop mengamati bintang." },
+            { id: 11, block: 1, subtest: "TKDA Verbal", question: "Semua mahasiswa UNS memakai almamater saat magang.\nFuad adalah mahasiswa UNS.\nKesimpulan yang sah adalah...", options: ["Fuad tidak memakai almamater saat magang.", "Fuad memakai almamater saat magang.", "Beberapa mahasiswa UNS tidak memakai almamater.", "Fuad memakai almamater di luar waktu magang.", "Hanya Fuad mahasiswa UNS yang memakai almamater."], correctIndex: 1, explanation: "Modus Ponens: Fuad mahasiswa UNS, maka wajib memakai almamater saat magang." },
+            { id: 12, block: 1, subtest: "TKDA Verbal", question: "Semua dosen Fakultas Kedokteran adalah peneliti.\nSebagian peneliti adalah penulis buku.\nKesimpulan yang sah adalah...", options: ["Semua dosen Fakultas Kedokteran adalah penulis buku.", "Sebagian dosen Fakultas Kedokteran adalah penulis buku.", "Sebagian peneliti bukan dosen Fakultas Kedokteran.", "Semua peneliti adalah dosen Fakultas Kedokteran.", "Tidak ada kesimpulan yang sah."], correctIndex: 2, explanation: "Karena Dosen FK adalah bagian dari peneliti, maka sebagian peneliti dipastikan bukan dosen FK." },
+            { id: 13, block: 1, subtest: "TKDA Verbal", question: "Jika hari hujan, jalanan basah.\nPagi ini jalanan tidak basah.\nKesimpulan yang sah adalah...", options: ["Pagi ini hujan lebat.", "Pagi ini tidak hujan.", "Hari ini mendung.", "Jalanan kering karena panas.", "Air hujan cepat meresap."], correctIndex: 1, explanation: "Modus Tollens: P -> Q. Ditemukan ~Q, maka kesimpulannya ~P (Tidak hujan)." },
+            { id: 14, block: 1, subtest: "TKDA Verbal", question: "Semua tanaman hias membutuhkan air.\nBeberapa tanaman hias tidak tahan panas matahari.\nKesimpulan yang sah adalah...", options: ["Semua tanaman yang membutuhkan air tidak tahan panas matahari.", "Beberapa tanaman hias yang membutuhkan air tidak tahan panas matahari.", "Semua tanaman hias tahan panas matahari.", "Beberapa tanaman hias tidak membutuhkan air tetapi tidak tahan panas.", "Semua tanaman yang tidak tahan panas matahari tidak membutuhkan air."], correctIndex: 1, explanation: "Karena semua tanaman hias butuh air, maka tanaman hias yang tidak tahan panas juga pasti butuh air." },
+            { id: 15, block: 1, subtest: "TKDA Verbal", question: "Jika lulus seleksi administrasi, peserta mengikuti ujian tertulis.\nJika mengikuti ujian tertulis, peserta harus membawa kartu ujian.\nKesimpulan yang sah adalah...", options: ["Semua peserta membawa kartu ujian tanpa seleksi.", "Peserta yang tidak lulus administrasi membawa kartu ujian.", "Jika lulus seleksi administrasi, peserta harus membawa kartu ujian.", "Peserta langsung ujian tanpa administrasi.", "Kartu ujian hanya dibawa jika diminta."], correctIndex: 2, explanation: "Silogisme: P -> Q, Q -> R. Maka P -> R." },
+            { id: 16, block: 1, subtest: "TKDA Verbal", question: "Semua atlet memiliki stamina yang baik.\nSebagian mahasiswa adalah atlet.\nKesimpulan yang sah adalah...", options: ["Semua mahasiswa memiliki stamina yang baik.", "Sebagian mahasiswa memiliki stamina yang baik.", "Sebagian mahasiswa tidak berstamina baik.", "Tidak ada mahasiswa yang memiliki stamina baik.", "Atlet yang berstamina baik adalah mahasiswa."], correctIndex: 1, explanation: "Sebagian mahasiswa yang merupakan atlet dipastikan memiliki stamina yang baik." },
+            { id: 17, block: 1, subtest: "TKDA Verbal", question: "Semua buku di perpustakaan adalah milik negara.\nSebagian buku di perpustakaan adalah buku fiksi.\nKesimpulan yang sah adalah...", options: ["Semua buku fiksi adalah milik negara.", "Sebagian buku fiksi di perpustakaan adalah milik negara.", "Tidak ada buku fiksi yang milik negara.", "Semua milik negara adalah buku fiksi.", "Semua buku perpustakaan adalah fiksi."], correctIndex: 1, explanation: "Sebagian buku fiksi di perpustakaan adalah milik negara." },
+            { id: 18, block: 1, subtest: "TKDA Verbal", question: "Tidak ada komputer yang tidak memerlukan aliran listrik.\nSemua laptop adalah komputer.\nKesimpulan yang sah adalah...", options: ["Beberapa laptop tidak memerlukan aliran listrik.", "Semua laptop memerlukan aliran listrik.", "Semua yang menggunakan aliran listrik adalah laptop.", "Komputer dan laptop tidak memerlukan aliran listrik.", "Tidak ada laptop yang memerlukan listrik."], correctIndex: 1, explanation: "Komputer butuh listrik, maka laptop sebagai komputer juga butuh listrik." },
+            { id: 19, block: 1, subtest: "TKDA Verbal", question: "Jika lulus ujian, maka Fuad bahagia.\nJika Fuad bahagia, maka ia akan mentraktir temannya.\nKenyataannya, Fuad tidak mentraktir temannya.\nKesimpulan yang sah adalah...", options: ["Fuad tidak lulus ujian.", "Fuad lulus ujian tapi tidak bahagia.", "Fuad tidak bahagia walaupun lulus ujian.", "Fuad menunda kelulusannya.", "Teman Fuad tidak mau ditraktir."], correctIndex: 0, explanation: "Modus Tollens dari silogisme bertingkat memastikan Fuad tidak lulus ujian." },
+            { id: 20, block: 1, subtest: "TKDA Verbal", question: "Semua burung berkembang biak dengan bertelur.\nPlatipus adalah hewan mamalia yang bertelur.\nKesimpulan yang sah adalah...", options: ["Platipus adalah burung.", "Platipus bukan termasuk burung.", "Beberapa burung adalah platipus.", "Semua yang bertelur adalah burung.", "Mamalia adalah bagian dari burung."], correctIndex: 1, explanation: "Platipus bukan burung meskipun ia berkembang biak dengan bertelur." },
+            { id: 21, block: 1, subtest: "TKDA Verbal", question: "LIMA MAHASISWA (A, B, C, D, E) MENGANTRE:\n- C mengantre tepat di belakang A.\n- E mengantre di depan B, tapi bukan di urutan pertama.\n- D mengantre di urutan terakhir (kelima).\n\nUrutan antrean mahasiswa dari pertama yang benar adalah...", options: ["A, C, E, B, D", "E, B, A, C, D", "A, E, C, B, D", "C, A, E, B, D", "B, E, A, C, D"], correctIndex: 0, explanation: "Memenuhi seluruh syarat batas antrean: A-C bersebelahan, E di depan B (E-B), dan D di urutan ke-5." },
+            { id: 22, block: 1, subtest: "TKDA Verbal", question: "Berdasarkan antrean nomor sebelumnya (A, C, E, B, D), siapakah yang berada pada antrean kedua?", options: ["A", "B", "C", "D", "E"], correctIndex: 2, explanation: "Urutan kedua diisi oleh C." },
+            { id: 23, block: 1, subtest: "TKDA Verbal", question: "Berdasarkan antrean nomor sebelumnya (A, C, E, B, D), jika E bertukar posisi dengan A, siapa yang berada di antrean pertama?", options: ["B", "C", "D", "E", "A"], correctIndex: 3, explanation: "Urutan baru menjadi E, C, A, B, D. Pertama adalah E." },
+            { id: 24, block: 1, subtest: "TKDA Verbal", question: "ENAM RUANGAN KANTOR BERJEJER (101 s.d. 106):\n- Ruangan Kimia berada tepat di sebelah kiri ruangan Fisika.\n- Ruangan Biologi tidak boleh bersebelahan dengan ruangan Matematika.\n- Ruangan Geologi menempati nomor 104.\n- Ruangan Matematika berada di nomor 101.\n\nManakah ruangan yang tidak mungkin menempati nomor 102?", options: ["Kimia", "Fisika", "Biologi", "Astronomi", "Geologi"], correctIndex: 2, explanation: "Karena Matematika di 101, Biologi dilarang keras bersebelahan di nomor 102." },
+            { id: 25, block: 1, subtest: "TKDA Verbal", question: "Berdasarkan data penempatan ruangan nomor sebelumnya, jika ruangan Kimia di nomor 102, di manakah posisi ruangan Fisika?", options: ["101", "103", "104", "105", "106"], correctIndex: 1, explanation: "Kimia di kiri Fisika. Jika Kimia di 102, Fisika di 103." },
+            { id: 26, block: 1, subtest: "TKDA Verbal", question: "Berdasarkan data penempatan ruangan nomor sebelumnya, jika Astronomi di nomor 105 dan Biologi di nomor 106, di manakah ruangan Kimia berada?", options: ["102", "103", "104", "105", "106"], correctIndex: 0, explanation: "Kimia menempati nomor sisa 102 (berpasangan dengan Fisika di 103)." },
+            { id: 27, block: 1, subtest: "TKDA Verbal", question: "LIMA PEMBELI JAKET (FUAD, DANI, GILANG, HENDRA, ILYAS) MEMILIH WARNA BERBEDA:\n- Hendra membeli jaket berwarna Merah.\n- Dani tidak membeli jaket Biru maupun Hijau.\n- Gilang membeli jaket Hitam.\n- Fuad tidak membeli jaket Hijau.\n\nJaket berwarna apakah yang dibeli oleh Dani?", options: ["Biru", "Merah", "Hitam", "Hijau", "Cokelat"], correctIndex: 4, explanation: "Dani memilih warna sisa Cokelat karena tidak menyukai Biru/Hijau." },
+            { id: 28, block: 1, subtest: "TKDA Verbal", question: "Berdasarkan data pembeli jaket nomor sebelumnya, jaket berwarna apakah yang dibeli oleh Fuad?", options: ["Biru", "Merah", "Hitam", "Hijau", "Cokelat"], correctIndex: 0, explanation: "Fuad tidak menyukai Hijau, maka memilih Biru." },
+            { id: 29, block: 1, subtest: "TKDA Verbal", question: "Berdasarkan data pembeli jaket nomor sebelumnya, jaket berwarna apakah yang dibeli oleh Ilyas?", options: ["Biru", "Merah", "Hitam", "Hijau", "Cokelat"], correctIndex: 3, explanation: "Ilyas mendapatkan warna Hijau." },
+            { id: 30, block: 1, subtest: "TKDA Verbal", question: "Berdasarkan data pembeli jaket nomor sebelumnya, pasangan orang dan warna jaket berikut yang benar adalah...", options: ["Fuad - Hijau", "Dani - Biru", "Ilyas - Hijau", "Hendra - Cokelat", "Gilang - Cokelat"], correctIndex: 2, explanation: "Pasangan benar: Ilyas - Hijau." },
+
+            // Numerik Deret & Kuantitatif (31 - 50)
+            { id: 31, block: 1, subtest: "TKDA Numerik", question: "Suku berikutnya dari barisan berikut adalah:\n\n2, 5, 9, 14, 20, ...", options: ["25", "26", "27", "28", "29"], correctIndex: 2, explanation: "Pola: +3, +4, +5, +6. Berikutnya +7 -> 27." },
+            { id: 32, block: 1, subtest: "TKDA Numerik", question: "Suku berikutnya dari barisan berikut adalah:\n\n1, 3, 7, 15, 31, ...", options: ["45", "55", "60", "63", "64"], correctIndex: 3, explanation: "Pola: (Un x 2) + 1. Berikutnya: 63." },
+            { id: 33, block: 1, subtest: "TKDA Numerik", question: "Suku berikutnya dari barisan berikut adalah:\n\n100, 95, 85, 70, 50, ...", options: ["30", "25", "20", "15", "10"], correctIndex: 1, explanation: "Pola: -5, -10, -15, -20. Berikutnya -25 -> 25." },
+            { id: 34, block: 1, subtest: "TKDA Numerik", question: "Suku berikutnya dari barisan berikut adalah:\n\n1, 4, 9, 16, 25, ...", options: ["30", "32", "35", "36", "40"], correctIndex: 3, explanation: "Deret kuadrat sempurna: 1, 4, 9, 16, 25, berikutnya 36." },
+            { id: 35, block: 1, subtest: "TKDA Numerik", question: "Suku berikutnya dari barisan huruf berikut adalah:\n\nA, C, E, G, ...", options: ["H", "I", "J", "K", "L"], correctIndex: 1, explanation: "Pola melompat ganjil: A(1), C(3), E(5), G(7). Berikutnya I(9)." },
+            { id: 36, block: 1, subtest: "TKDA Numerik", question: "Suku berikutnya dari barisan huruf berikut adalah:\n\nZ, X, V, T, ...", options: ["S", "R", "Q", "P", "O"], correctIndex: 1, explanation: "Mundur lompat satu huruf: Z, X, V, T, berikutnya R." },
+            { id: 37, block: 1, subtest: "TKDA Numerik", question: "Suku berikutnya dari barisan berikut adalah:\n\n2, 3, 5, 8, 13, 21, ...", options: ["28", "30", "34", "38", "44"], correctIndex: 2, explanation: "Fibonacci: 13 + 21 = 34." },
+            { id: 38, block: 1, subtest: "TKDA Numerik", question: "Suku berikutnya dari barisan berikut adalah:\n\n1, 2, 4, 8, 16, ...", options: ["20", "24", "28", "32", "36"], correctIndex: 3, explanation: "Dikali 2 konstan: 16 x 2 = 32." },
+            { id: 39, block: 1, subtest: "TKDA Numerik", question: "Suku berikutnya dari barisan berikut adalah:\n\n3, 6, 5, 10, 9, 18, 17, ...", options: ["16", "20", "24", "34", "36"], correctIndex: 3, explanation: "Pola: x2, -1. Berikutnya: 17 x 2 = 34." },
+            { id: 40, block: 1, subtest: "TKDA Numerik", question: "Suku berikutnya dari barisan berikut adalah:\n\n81, 64, 49, 36, ...", options: ["30", "25", "20", "16", "15"], correctIndex: 1, explanation: "Kuadrat mundur dari 9, 8, 7, 6. Berikutnya 5^2 = 25." },
+            { id: 41, block: 1, subtest: "TKDA Numerik", question: "Hitunglah nilai dari:\n\n0,75 + (1/4 * 2) - 0,5 = ...", options: ["0,25", "0,50", "0,75", "1,00", "1,25"], correctIndex: 2, explanation: "0,75 + 0,5 - 0,5 = 0,75." },
+            { id: 42, block: 1, subtest: "TKDA Numerik", question: "Berapakah 25% dari 120 dibagi dengan 0,5?", options: ["15", "30", "45", "60", "75"], correctIndex: 3, explanation: "30 / 0,5 = 60." },
+            { id: 43, block: 1, subtest: "TKDA Numerik", question: "Jika x = 5 dan y = 3, maka nilai dari x^2 - 2xy + y^2 adalah...", options: ["4", "8", "16", "25", "32"], correctIndex: 0, explanation: "(x-y)^2 = (5-3)^2 = 4." },
+            { id: 44, block: 1, subtest: "TKDA Numerik", question: "Carilah nilai dari:\n\n√(144) + 5^2 - 10 = ...", options: ["17", "22", "27", "32", "37"], correctIndex: 2, explanation: "12 + 25 - 10 = 27." },
+            { id: 45, block: 1, subtest: "TKDA Numerik", question: "Jika 3a - 5 = 20, berapakah nilai dari 6a - 2?", options: ["20", "24", "26", "28", "30"], correctIndex: 3, explanation: "3a = 25 -> a = 5. Maka 6a - 2 = 28." },
+            { id: 46, block: 1, subtest: "TKDA Numerik", question: "Jika P adalah harga setelah diskon 20% dari barang seharga Rp 100.000, dan Q adalah harga setelah dua kali diskon bertingkat 10% + 10% dari barang seharga Rp 100.000. Manakah hubungan yang benar?", options: ["P > Q", "P < Q", "P = Q", "Hubungan tidak dapat ditentukan", "P = 2Q"], correctIndex: 1, explanation: "P = Rp 80.000. Q = 100k x 0,9 x 0,9 = Rp 81.000. Maka P < Q." },
+            { id: 47, block: 1, subtest: "TKDA Numerik", question: "Jika x adalah jumlah detik dalam 1 jam, dan y adalah jumlah menit dalam 60 jam. Hubungan x dan y adalah...", options: ["x > y", "x < y", "x = y", "Hubungan tidak dapat ditentukan", "x = y + 100"], correctIndex: 2, explanation: "x = 3600 detik. y = 60 x 60 = 3600 menit. x = y." },
+            { id: 48, block: 1, subtest: "TKDA Numerik", question: "Jika a = 3 dan b = -3.\nP = a^2 + b^2 dan Q = (a+b)^2.\nHubungan P dan Q adalah...", options: ["P > Q", "P < Q", "P = Q", "Hubungan tidak dapat ditentukan", "P = Q + 5"], correctIndex: 0, explanation: "P = 9 + 9 = 18. Q = 0^2 = 0. P > Q." },
+            { id: 49, block: 1, subtest: "TKDA Numerik", question: "Sebuah tangki air dapat diisi penuh dalam waktu 4 jam oleh pipa A, dan 6 jam oleh pipa B. Jika P adalah waktu pengisian bersama-sama, dan Q adalah 2,5 jam. Hubungan P dan Q adalah...", options: ["P > Q", "P < Q", "P = Q", "Hubungan tidak dapat ditentukan", "P = 2Q"], correctIndex: 1, explanation: "1/P = 1/4 + 1/6 = 5/12 -> P = 2,4 jam. Q = 2,5 jam. P < Q." },
+            { id: 50, block: 1, subtest: "TKDA Numerik", question: "Jika x > 0 dan y < 0. P = x * y dan Q = x / y. Hubungan P dan Q adalah...", options: ["P > Q", "P < Q", "P = Q", "Hubungan tidak dapat ditentukan", "P dan Q positif"], correctIndex: 3, explanation: "Tanpa nilai angka pembanding, hubungan tidak dapat ditentukan mutlak karena keduanya negatif." },
+
+            // 20 Soal Figural Scribd Asli (51 - 70)
+            { id: 51, block: 1, subtest: "TKDA Figural", diagramType: "fig_scribd_1", question: "TES ANALOGI GAMBAR (Scribd Q1):\nCylinder -> Circle :: Cube -> ?", options: ["Square / Persegi 2D", "3D Cube", "Trapezoid", "Rectangle", "Circle"], correctIndex: 0, explanation: "Proyeksi ortogonal 3D ke 2D. Silinder tampak depan lingkaran, kubus persegi." },
+            { id: 52, block: 1, subtest: "TKDA Figural", diagramType: "fig_scribd_2", question: "TES ANALOGI GAMBAR (Scribd Q2):\nSegitiga arsir -> Segitiga diagonal & 3 kecil :: Setengah lingkaran arsir -> ?", options: ["Setengah lingkaran diagonal & 3 kecil", "Segitiga & 2 lingkaran", "Setengah lingkaran arsir penuh", "Kotak arsir & lingkaran", "Satu lingkaran penuh"], correctIndex: 0, explanation: "Mengikuti pola pembelahan bidang dan penambahan 3 objek kecil sejenis." },
+            { id: 53, block: 1, subtest: "TKDA Figural", diagramType: "fig_scribd_3", question: "TES ANALOGI GAMBAR (Scribd Q3):\nSegi lima dibalik :: Setengah lingkaran dibalik dengan kotak -> ?", options: ["Setengah lingkaran dibalik dengan kotak putih", "Setengah lingkaran hitam penuh", "Dua lingkaran penuh bertumpuk", "Setengah lingkaran dibalik dengan kotak hitam", "Kotak hitam besar polos"], correctIndex: 0, explanation: "Inversi kedudukan objek utama dan pemutihan titik dalam." },
+            { id: 54, block: 1, subtest: "TKDA Figural", diagramType: "fig_scribd_4", question: "TES ANALOGI GAMBAR (Scribd Q4):\nKacamata bertumpuk -> Kacamata dipisah :: Botol bertumpuk -> ?", options: ["Botol dipisah dengan bagian irisan berarsir", "Botol tunggal polos", "Dua buah lingkaran", "Botol bersilangan hitam", "Botol sejajar tanpa arsir"], correctIndex: 0, explanation: "Pola memisahkan tumpukan dan memberikan arsiran khusus pada irisan baru." },
+            { id: 55, block: 1, subtest: "TKDA Figural", diagramType: "fig_scribd_5", question: "TES ANALOGI GAMBAR (Scribd Q5):\nPanah atas -> Panah horizontal :: Garis lingkaran vertikal -> ?", options: ["Garis lingkaran horizontal di kedua ujung", "Garis vertikal lingkaran di bawah", "Garis horizontal polos", "Garis silang lingkaran", "Dua lingkaran sejajar"], correctIndex: 0, explanation: "Mengalami rotasi 90 derajat dengan penggandaan titik ujung." },
+            { id: 56, block: 1, subtest: "TKDA Figural", diagramType: "fig_scribd_6", question: "TES ANALOGI GAMBAR (Scribd Q6):\nBelah ketupat hitam -> Belah ketupat putih :: Segitiga hitam bertumpuk -> ?", options: ["Segitiga putih bertumpuk silinder", "Segitiga hitam polos", "Dua lingkaran penuh bertumpuk", "Segitiga putih polos", "Segitiga hitam bertumpuk tiga"], correctIndex: 0, explanation: "Warna bidang utama diubah dari hitam pekat menjadi putih bersih." },
+            { id: 57, block: 1, subtest: "TKDA Figural", diagramType: "fig_scribd_7", question: "TES ANALOGI GAMBAR (Scribd Q7):\nTiga lingkaran kecil -> Huruf F :: Empat lingkaran kecil -> ?", options: ["Huruf H", "Huruf T", "Huruf I", "Huruf Z", "Huruf W"], correctIndex: 1, explanation: "Pola jumlah terminal ujung garis huruf. F memiliki 3 ujung, T memiliki 3 ujung, namun H memiliki 4 ujung." },
+            { id: 58, block: 1, subtest: "TKDA Figural", diagramType: "fig_scribd_8", question: "TES ANALOGI GAMBAR (Scribd Q8):\nSegitiga putih -> Segitiga dibelah vertikal setengah hitam :: Persegi putih -> ?", options: ["Persegi dibelah vertikal setengah hitam", "Persegi hitam polos", "Segitiga hitam setengah", "Lingkaran belah hitam", "Persegi panjang polos"], correctIndex: 0, explanation: "Membagi bidang datar tegak lurus secara simetris dan mengarsir setengah sisinya." },
+            { id: 59, block: 1, subtest: "TKDA Figural", diagramType: "fig_scribd_9", question: "TES MATRIKS GAMBAR 3x3 (Scribd Q9):\nLengkapi kotak tanda tanya (?) pada matriks di samping!", options: ["Opsi A (Putih penuh)", "Opsi B (Arsir diagonal)", "Opsi C (Hitam penuh)", "Opsi D (Silang tengah)", "Opsi E (Setengah arsir)"], correctIndex: 1, explanation: "Pola rotasi arsir diagonal sekuensial pada baris matriks." },
+            { id: 60, block: 1, subtest: "TKDA Figural", diagramType: "fig_scribd_10", question: "TES ANALOGI GAMBAR (Scribd Q10):\nSemicircle & triangle -> Triangle & circle :: Pentagon & square -> ?", options: ["Square & pentagon", "Pentagon & circle", "Square polos", "Dua buah persegi bertumpuk", "Segitiga di dalam lingkaran"], correctIndex: 0, explanation: "Inversi kedudukan bentuk geometris dalam dan luar." },
+            { id: 61, block: 1, subtest: "TKDA Figural", diagramType: "fig_scribd_11", question: "TES ANALOGI GAMBAR (Scribd Q11):\nBendera di kiri atas -> Bendera di kanan bawah :: Trapesium di kanan atas -> ?", options: ["Trapesium di kiri bawah", "Trapesium tetap", "Lingkaran di tengah", "Trapesium di kiri atas", "Persegi hitam polos"], correctIndex: 0, explanation: "Inversi posisi seberang sumbu diagonal." },
+            { id: 62, block: 1, subtest: "TKDA Figural", diagramType: "fig_scribd_12", question: "TES MATRIKS JARING (Scribd Q12):\nTentukan pola kelanjutan garis pada sel tanda tanya (?)!", options: ["Garis lurus vertikal tunggal", "Garis lurus horizontal tunggal", "Garis silang penuh", "Garis siku kanan-bawah", "Garis T terbalik"], correctIndex: 3, explanation: "Kombinasi penjumlahan segmen garis kolom satu dan dua." },
+            { id: 63, block: 1, subtest: "TKDA Figural", diagramType: "fig_scribd_13", question: "TES MATRIKS BULATAN (Scribd Q13):\nLengkapi letak bulatan hitam-putih yang kosong pada tanda tanya (?)!", options: ["Bulatan hitam di kanan bawah, putih di kiri atas", "Bulatan putih semua", "Bulatan hitam semua", "Bulatan berselang-seling horizontal", "Tanpa ada bulatan sama sekali"], correctIndex: 0, explanation: "Pergeseran rotasi posisi bulatan secara konstan searah jarum jam." },
+            { id: 64, block: 1, subtest: "TKDA Figural", diagramType: "fig_scribd_14", question: "TES LOGIKA MATRIKS HURUF (Scribd Q14):\nTentukan huruf yang tepat untuk menggantikan tanda tanya (?):\nL | N | W\nT | H | E\nX | F | ?", options: ["V", "K", "C", "M", "Z"], correctIndex: 4, explanation: "Huruf Z melengkapi sekuens sudut dan lekukan bentuk huruf." },
+            { id: 65, block: 1, subtest: "TKDA Figural", diagramType: "fig_scribd_15", question: "TES MATRIKS LOGIKA BENTUK (Scribd Q15):\nLengkapi kombinasi bangun datar yang hilang pada matriks di samping!", options: ["Trophy putih dengan lingkaran hitam", "Trophy hitam dengan lingkaran putih", "Flask hitam dengan kotak putih", "Diamond putih dengan silang", "Trophy arsir horizontal"], correctIndex: 0, explanation: "Distribusi variasi bentuk Trophy, Flask, dan Diamond secara merata." },
+            { id: 66, block: 1, subtest: "TKDA Figural", diagramType: "fig_scribd_16", question: "TES MATRIKS JARING BENANG (Scribd Q16):\nTentukan kelanjutan rajutan garis pada sel tanda tanya (?)!", options: ["Kotak terbagi empat garis tegak", "Kotak terbelah diagonal tunggal", "Kotak bersilang silang penuh", "Kotak polos", "Lingkaran di dalam kotak"], correctIndex: 0, explanation: "Pola tumpuk gabungan garis pembagi vertikal dan horizontal." },
+            { id: 67, block: 1, subtest: "TKDA Figural", diagramType: "fig_scribd_17", question: "TES MATRIKS SEGI-N (Scribd Q17):\nLengkapi bentuk segi banyak yang kosong pada tanda tanya (?)!", options: ["Segi lima berlubang bulat di tengah", "Segi enam hitam penuh", "Segi empat bergaris diagonal", "Lingkaran berarsir penuh", "Segitiga putih polos"], correctIndex: 0, explanation: "Setiap kolom/baris memuat Segi-6, Segi-5, dan Segi-4 secara bergiliran." },
+            { id: 68, block: 1, subtest: "TKDA Figural", diagramType: "fig_scribd_18", question: "TES ODD-ONE-OUT (Scribd Q18):\nManakah gambar yang tidak termasuk kelompoknya?", options: ["Gambar a (Segitiga berlekuk)", "Gambar b (Segi empat berlekuk)", "Gambar c (Trapesium berlekuk)", "Gambar d (Siku-siku berlekuk)", "Gambar e (Segi enam beraturan mulus)"], correctIndex: 4, explanation: "Seluruh bentuk a-d memiliki lekukan destruktif ke dalam, sedangkan e mulus beraturan." },
+            { id: 69, block: 1, subtest: "TKDA Figural", diagramType: "fig_scribd_19", question: "TES ODD-ONE-OUT (Scribd Q19):\nManakah susunan kombinasi gambar berikut yang TIDAK SEKELOMPOK?", options: ["Kombinasi a", "Kombinasi b", "Kombinasi c", "Kombinasi d", "Kombinasi e (Letak bintang berada di luar area kotak)"], correctIndex: 4, explanation: "Kombinasi e menyimpang karena menaruh letak bintang di luar penutup kotak." },
+            { id: 70, block: 1, subtest: "TKDA Figural", diagramType: "fig_scribd_20", question: "TES ODD-ONE-OUT (Scribd Q20):\nManakah gambar rotasi silinder berikut yang menyimpang dari kelompoknya?", options: ["Silinder a", "Silinder b", "Silinder c (Letak bintang terbalik posisinya di bawah)", "Silinder d", "Silinder e"], correctIndex: 2, explanation: "Silinder c menunjukkan arah hadap rotasi bintang yang menyimpang dari kelompoknya." },
+
+            // ================== BLOK 2: PENALARAN & LITERASI (SOAL 71 - 140) ==================
+            // Bahasa Indonesia (71 - 100) - Diambil langsung dari PDF-mu!
+            { id: 71, block: 2, subtest: "Bahasa Indonesia", passageKey: "A", question: "Berdasarkan Teks Bacaan I, apakah gagasan pokok yang ingin disampaikan oleh penulis?", options: ["Kampus Kentingan UNS merupakan pelopor penggunaan teknologi Al di Indonesia.", "Al generator teks telah sepenuhnya menggantikan peran dosen dalam bimbingan skripsi.", "Polarisasi pandangan mengenai dampak penerapan Al terhadap produktivitas dan kualitas kognitif di perguruan tinggi.", "Kekhawatiran para kritikus akademik tentang hilangnya kejujuran ilmiah di lingkungan kampus Solo.", "Panduan etis regulatif penggunaan internet gratis bagi mahasiswa di lingkungan kampus UNS Kentingan."], correctIndex: 2, explanation: "Gagasan pokok membahas polarisasi pandangan akademisi mengenai penerapan AI di perguruan tinggi." },
+            { id: 72, block: 2, subtest: "Bahasa Indonesia", passageKey: "A", question: "Pernyataan berikut yang paling sesuai dengan isi Teks Bacaan I adalah...", options: ["Seluruh dosen di UNS menolak secara mutlak kehadiran teknologi kecerdasan buatan.", "Al generator teks terbukti dapat menumbuhkan daya pikir kritis yang orisinal pada mahasiswa.", "Kampus Kentingan UNS sedang menyusun aturan etis agar pemanfaatan teknologi digital tidak menafikan kejujuran ilmiah.", "Penulisan draf ilmiah mahasiswa tidak lagi memerlukan bimbingan dosen berkat adanya asisten Al.", "Pelaku plagiarisme di kalangan mahasiswa menurun drastis setelah diterapkannya sistem Al regulatif."], correctIndex: 2, explanation: "Sesuai dengan kalimat terakhir paragraf ketiga mengenai penyusunan panduan etis regulatif oleh UNS." },
+            { id: 73, block: 2, subtest: "Bahasa Indonesia", passageKey: "A", question: "Makna istilah 'polarisasi' dalam paragraf di atas merujuk pada...", options: ["Penyatuan visi dan misi antara mahasiswa dengan jajaran rektorat.", "Proses pengelompokan dua bagian yang saling berlawanan arah atau berbeda pendapat.", "Penyebaran informasi secara cepat menggunakan media transmisi satelit.", "Penurunan nilai moral akademik yang disebabkan oleh budaya instan.", "Pembatasan akses internet secara sepihak oleh otoritas kampus."], correctIndex: 1, explanation: "Menurut KBBI, polarisasi adalah pembagian atas dua bagian atau kelompok yang berlawanan." },
+            { id: 74, block: 2, subtest: "Bahasa Indonesia", passageKey: "A", question: "Berdasarkan analisis isi teks, implikasi negatif utama yang dikhawatirkan akibat penggunaan Al yang tidak terkontrol adalah...", options: ["Mahasiswa akan malas datang ke kampus Kentingan UNS untuk bimbingan.", "Menurunnya kecepatan komputasi data pada server perpustakaan pusat.", "Hilangnya kemampuan berpikir kritis, orisinalitas argumen, serta ketajaman penalaran analitis mahasiswa.", "Meningkatnya biaya operasional sistem IT universitas akibat lonjakan kuota data.", "Hilangnya rasa hormat mahasiswa kepada dosen yang gagap teknologi."], correctIndex: 2, explanation: "Dijelaskan di paragraf kedua kekhawatiran melumpuhnya daya kritis orisinal dan ketajaman analisis." },
+            { id: 75, block: 2, subtest: "Bahasa Indonesia", passageKey: "A", question: "Kata penghubung (konjungsi) pertentangan antarparagraf atau antarkalimat yang digunakan penulis untuk menjembatani dua kubu pandangan dalam teks adalah...", options: ["Sehingga", "Namun", "Karena", "Dan", "Bahwa"], correctIndex: 1, explanation: "Konjungsi 'Namun' digunakan untuk menghubungkan pertentangan antarkalimat/paragraf." },
+            { id: 76, block: 2, subtest: "Bahasa Indonesia", passageKey: "A", question: "Antonim yang paling tepat dari kata 'akselerasi' yang terdapat dalam teks adalah...", options: ["Kecepatan", "Retardasi / Deselerasi", "Elevasi", "Inovasi", "Stabilisasi"], correctIndex: 1, explanation: "Lawan kata akselerasi (percepatan) adalah deselerasi (perlambatan)." },
+            { id: 77, block: 2, subtest: "Bahasa Indonesia", passageKey: "B", question: "Apa fungsi utama sistem tingkat tutur bahasa Jawa menurut teks di atas?", options: ["Mempermudah transaksi ekonomi perdagangan di pasar-pasar tradisional Surakarta.", "Berfungsi sebagai media pertunjukan ketoprak dan wayang kulit semata.", "Sebagai representasi nilai penghormatan, penanda hierarki sosial, dan penjaga stabilitas kultural masyarakat.", "Menghilangkan kesenjangan sosial ekonomi di antara kaum bangsawan dan masyarakat biasa.", "Sebagai bahan ajar wajib bagi seluruh mahasiswa asing yang menempuh pendidikan di UNS Solo."], correctIndex: 2, explanation: "Tingkat tutur berfungsi memetakan pranata sosial, mewakili nilai penghormatan, dan stabilitas kultural." },
+            { id: 80, block: 2, subtest: "Bahasa Indonesia", passageKey: "B", question: "Faktor-faktor apa saja yang memengaruhi penentuan tingkat tutur ketika seseorang berbicara bahasa Jawa berdasarkan wacana tersebut?", options: ["Tingkat kecerdasan akademik, kekayaan materi, dan penampilan luar penutur.", "Usia, tingkat keakraban, derajat hubungan kekerabatan, dan status jabatan sosial.", "Suku asal lawan bicara, preferensi politik, dan asal institusi pendidikan tinggi.", "Lokasi geografis pembicaraan, jenis gawai yang digunakan, dan cuaca saat berbicara.", "Durasi pembicaraan dan volume suara penutur saat melafalkan kata."], correctIndex: 1, explanation: "Berdasarkan paragraf kedua: didasarkan pada usia, kekerabatan, status, hingga keakraban." },
+            { id: 79, block: 2, subtest: "Bahasa Indonesia", passageKey: "B", question: "Fenomena pergeseran kebahasaan apa yang tengah dialami generasi muda di Solo Raya menurut teks di atas?", options: ["Berpindah menggunakan bahasa asing secara fasih dalam obrolan keluarga.", "Keengganan total berkomunikasi menggunakan bahasa lisan di tempat umum.", "Kecenderungan beralih menggunakan bahasa Indonesia ragam santai dalam percakapan sehari-hari.", "Menolak secara frontal aturan adat istiadat perkawinan tradisional Keraton Surakarta.", "Penggunaan bahasa isyarat untuk menjaga kerahasiaan kelompok sosial tertentu."], correctIndex: 2, explanation: "Generasi muda mulai beralih menggunakan bahasa Indonesia ragam santai." },
+            { id: 80, block: 2, subtest: "Bahasa Indonesia", passageKey: "B", question: "Cermati penulisan kata-kata serapan berikut. Manakah penulisan kata yang tidak baku berdasarkan ejaan bahasa Indonesia resmi?", options: ["Kompleksitas", "Sosiolinguistik", "Hierarkis", "Pranata", "Globalisasi"], correctIndex: 2, explanation: "Kata 'Hirarkis' tidak baku. Bentuk baku yang benar menurut KBBI adalah 'Hierarkis'." },
+            { id: 81, block: 2, subtest: "Bahasa Indonesia", passageKey: "B", question: "Ide pokok penjelas pada paragraf terakhir Teks Bacaan II menekankan pentingnya...", options: ["Pengembangan kurikulum bahasa Inggris terintegrasi di Solo Raya.", "Pembatasan penggunaan bahasa Indonesia di lingkungan kantor pemerintahan.", "Pelestarian tata krama berbahasa Jawa demi keharmonisan dan stabilitas sosial masyarakat.", "Modernisasi total struktur kebahasaan kraton agar ramah milenial.", "Pelaksanaan festival sosiolinguistik tahunan di Balai Kota Surakarta."], correctIndex: 2, explanation: "Menekankan vitalnya pelestarian tata krama berbahasa Jawa demi menjaga stabilitas kultural." },
+            { id: 82, block: 2, subtest: "Bahasa Indonesia", passageKey: "B", question: "Pertanyaan di bawah ini yang jawabannya tidak dapat ditemukan di dalam Teks Bacaan II adalah...", options: ["Apa sajakah tingkatan tutur dalam bahasa Jawa yang disebutkan dalam teks?", "Mengapa generasi muda di Solo Raya cenderung mengalami pergeseran bahasa?", "Di daerah manakah pelestarian tata krama bahasa Jawa dipandang vital menurut teks?", "Bagaimana pengaruh modernisasi globalisasi terhadap penggunaan bahasa generasi muda?", "Sejak tahun berapakah tingkat tutur Krama mulai diajarkan secara formal di sekolah Jawa?"], correctIndex: 4, explanation: "Teks tidak memuat data historis atau tahun pengajaran tingkat tutur Krama di sekolah formal." },
+            { id: 83, block: 2, subtest: "Bahasa Indonesia", passageKey: "C", question: "Manakah yang menjadi ide pokok bahasan utama pada Teks Bacaan III?", options: ["Rencana penghapusan seluruh armada kendaraan berbahan bakar fosil di wilayah Solo.", "Kesuksesan dan tantangan evaluasi penataan infrastruktur transportasi publik ramah lingkungan di Surakarta.", "Tarif tiket kereta bandara Adi Soemarmo yang dirasa memberatkan masyarakat golongan bawah.", "Konflik sosial antara pengemudi ojek online dengan supir bus Batik Solo Trans di sepanjang jalan Slamet Riyadi.", "Sejarah panjang perkembangan tata ruang jalur hijau pedestrian ramah lingkungan di Jawa Tengah."], correctIndex: 1, explanation: "Membahas pencapaian konektivitas transportasi umum serta tantangan integrasi tarif/pedestrian." },
+            { id: 84, block: 2, subtest: "Bahasa Indonesia", passageKey: "C", question: "Berdasarkan teks, apa manfaat ekonomi langsung yang dirasakan akibat kehadiran koridor BST?", options: ["Pembagian subsidi bahan bakar minyak gratis bagi warga Solo.", "Terbukanya lapangan kerja baru khusus bagi lulusan terbaik teknik mesin UNS.", "Menghidupkan gairah aktivitas ekonomi di kawasan niaga baru di sekitar simpul rute halte bus.", "Menurunkan biaya pajak tahunan kendaraan pribadi warga lokal secara drastis.", "Terbentuknya kesepakatan ekspor suku cadang kendaraan massal ke luar negeri."], correctIndex: 2, explanation: "Mendorong aktivitas ekonomi di sepanjang koridor pemberhentian halte utama." },
+            { id: 85, block: 2, subtest: "Bahasa Indonesia", passageKey: "C", question: "Dari teks tersebut, manakah yang digolongkan sebagai fakta objektif?", options: ["Naik-turunnya minat masyarakat murni dipengaruhi oleh teduhnya pepohonan di sepanjang jalan.", "Adanya layanan bus Batik Solo Trans (BST) dan kereta rel bandara Adi Soemarmo di wilayah Surakarta.", "Jalur pedestrian di kota Solo merupakan jalur terbaik dan terindah di seluruh wilayah pulau Jawa.", "Tarif tiket terintegrasi dipastikan akan langsung menghentikan kemacetan lalu lintas Solo Raya.", "Seluruh pemilik mobil pribadi di Solo Raya bersedia menjual mobilnya demi naik bus massal."], correctIndex: 1, explanation: "Keberadaan operasional BST dan rute kereta rel bandara adalah fakta objektif empiris." },
+            { id: 86, block: 2, subtest: "Bahasa Indonesia", passageKey: "C", question: "Kata dasar dari kata bentukan 'pembangunan' adalah...", options: ["Bangun", "Pembangun", "Bangunan", "Dibangun", "Membangun"], correctIndex: 0, explanation: "Kata dasar pembangunan adalah bangun." },
+            { id: 87, block: 2, subtest: "Bahasa Indonesia", passageKey: "C", question: "Konjungsi korelatif 'tidak hanya..., melainkan...' pada paragraf kedua kurang tepat menurut aturan tata bahasa baku. Pasangan yang benar adalah...", options: ["tidak hanya..., tetapi juga...", "bukan hanya..., melainkan juga...", "melainkan..., tetapi juga...", "tidak hanya..., bahkan juga...", "bukan hanya..., melainkan hanya..."], correctIndex: 0, explanation: "Pasangan korelatif baku untuk 'tidak hanya' adalah 'tetapi juga'." },
+            { id: 88, block: 2, subtest: "Bahasa Indonesia", passageKey: "C", question: "Padanan kata bahasa Indonesia yang paling tepat dan baku untuk istilah serapan 'pedestrian' adalah...", options: ["Jalan layang penyeberangan", "Trotoar / jalur pejalan kaki", "Jembatan penyeberangan orang", "Jalur pesepeda santai", "Halte bus transit umum"], correctIndex: 1, explanation: "Pedestrian merujuk kepada pejalan kaki atau jalur pejalan kaki khusus (trotoar)." },
+            { id: 89, block: 2, subtest: "Bahasa Indonesia", passageKey: "D", question: "Berdasarkan Teks Bacaan IV, apa syarat teoretis utama agar suatu konstruksi jembatan layang berada dalam kondisi setimbang statis?", options: ["Penggunaan material beton berkekuatan tinggi di atas fondasi tanah berkapasitas besar.", "Jumlah nilai resultan total seluruh gaya (\\Sigma \\vec{F}) dan momen gaya torsi harus bernilai nol.", "Panjang total rentang jembatan tidak boleh melebihi batas koordinat spasial 100 meter.", "Konstruksi penahan jembatan harus diletakkan sejajar lurus dengan arah koordinat sumbu mendatar (x).", "Jembatan harus dibuat melengkung simetris sempurna untuk mereduksi getaran seismik gempa bumi."], correctIndex: 1, explanation: "Syarat mutlak kesetimbangan statis adalah sigma gaya dan momen gaya (torsi) bernilai nol." },
+            { id: 90, block: 2, subtest: "Bahasa Indonesia", passageKey: "D", question: "Apakah dampak negatif yang dapat terjadi jika terjadi kesalahan kalkulasi vektor gaya penahan jembatan menurut wacana tersebut?", options: ["Meningkatnya anggaran dana pemeliharaan tahunan dinas perhubungan.", "Terjadinya kegagalan struktural fatal yang membahayakan keselamatan pengguna jembatan.", "Terganggunya keindahan tata kota Surakarta akibat kemiringan sudut penahan jembatan.", "Pembatalan sepihak pengerjaan proyek oleh kontraktor swasta asing.", "Menurunnya akreditasi kelulusan bagi seluruh mahasiswa Fakultas Teknik UNS."], correctIndex: 1, explanation: "Penyimpangan batas kalkulasi memicu kegagalan struktural fatal penahan material jembatan." },
+            { id: 91, block: 2, subtest: "Bahasa Indonesia", passageKey: "D", question: "Dalam paragraf di atas, kata 'vektor' dibedakan dari besaran skalar. Perbedaan mendasar di antara kedua besaran tersebut adalah...", options: ["Vektor hanya memiliki arah tindakan, sedangkan skalar hanya memiliki nilai angka.", "Vektor memiliki nilai dan juga arah tindakan, sedangkan skalar hanya memiliki nilai tanpa arah.", "Vektor tidak memerlukan koordinat matematika, sedangkan skalar mutlak membutuhkan sumbu x dan y.", "Vektor selalu bernilai positif, sedangkan skalar selalu bernilai negatif.", "Vektor digunakan untuk benda bergerak cepat, sedangkan skalar digunakan untuk benda diam setimbang."], correctIndex: 1, explanation: "Vektor memiliki nilai dan juga arah tindakan, skalar hanya memiliki nilai numerik tanpa arah." },
+            { id: 92, block: 2, subtest: "Bahasa Indonesia", passageKey: "D", question: "Ide penjelas pada bagian akhir wacana tersebut memaparkan bahwa konsep mekanika kesetimbangan gaya bertujuan untuk...", options: ["Mempermudah proses pengujian kekuatan struktur jalan raya di laboratorium UNS.", "Membantu mahasiswa teknik memenangkan kompetisi rancang jembatan nasional.", "Menghasilkan rancangan infrastruktur sipil yang andal, aman, dan berdaya guna jangka panjang.", "Menyingkat durasi waktu pengerjaan pembangunan jembatan gantung di pedesaan.", "Menghemat penggunaan bahan baku baja penahan fondasi jembatan layang."], correctIndex: 2, explanation: "Tujuan penguasaan materi ini adalah menghasilkan rancangan infrastruktur sipil andal dan aman jangka panjang." },
+            { id: 93, block: 2, subtest: "Bahasa Indonesia", passageKey: "D", question: "Istilah 'torsi' dalam fisika mekanika seperti yang disebutkan dalam teks merujuk pada...", options: ["Kekuatan tekuk beton jembatan akibat perubahan suhu udara ekstrem.", "Ukuran keefektifan gaya yang bekerja pada suatu benda untuk memutar benda tersebut terhadap porosnya.", "Kecepatan getaran struktur besi jembatan saat dilalui truk bermuatan berat.", "Panjang total kabel baja penahan jembatan suspensi dari ujung ke ujung.", "Tekanan fluida air sungai terhadap fondasi utama tiang pancang jembatan."], correctIndex: 1, explanation: "Torsi mengukur kecenderungan suatu gaya luar untuk memutarkan benda terhadap porosnya." },
+            { id: 94, block: 2, subtest: "Bahasa Indonesia", passageKey: "D", question: "Sinonim yang paling tepat untuk kata 'presisi' yang tercantum pada Teks Bacaan IV adalah...", options: ["Akurat / Tepat", "Cepat / Kilat", "Kuat / Kokoh", "Luas / Lebar", "Elastis / Lentur"], correctIndex: 0, explanation: "Presisi bersinonim langsung dengan keakuratan atau ketepatan fisis yang detil." },
+            { id: 95, block: 2, subtest: "Bahasa Indonesia", passageKey: "E", question: "Berbasis Teks Bacaan V, lembaga manakah yang berperan sebagai inkubator bisnis terpadu pemacu ekosistem inovasi di Jawa Tengah?", options: ["Keraton Kasunanan Surakarta Hadiningrat.", "Solo Technopark (STP).", "Gedung Rektorat Universitas Sebelas Maret.", "Balai Kota Surakarta dinas perdagangan.", "Asosiasi Pengusaha Muda Indonesia Solo."], correctIndex: 1, explanation: "Sesuai paragraf pertama mengenai peran inkubator bisnis terpadu Solo Technopark (STP)." },
+            { id: 96, block: 2, subtest: "Bahasa Indonesia", passageKey: "E", question: "Layanan bantuan apa saja yang diperoleh pelaku bisnis rintisan di Solo Technopark (STP) menurut teks di atas?", options: ["Pembagian laptop bersistem operasi khusus secara gratis bagi seluruh pendaftar.", "Pelatihan teknologi digital, manajemen keuangan usaha, hingga bantuan proposal permodalan.", "Pengurusan izin mendirikan bangunan usaha rintisan di pusat kota Solo.", "Bantuan hukum pengerjaan hak paten merek dagang nasional.", "Penggratisan pajak ekspor barang seni kerajinan tradisional selama satu dekade."], correctIndex: 1, explanation: "Penyediaan materi bimbingan digital, keuangan usaha, dan bantuan rancangan proposal permodalan." },
+            { id: 97, block: 2, subtest: "Bahasa Indonesia", passageKey: "E", question: "Apa hambatan utama yang masih dihadapi oleh para pelaku industri kreatif lokal Solo berdasarkan teks?", options: ["Rendahnya minat generasi muda Solo Raya untuk belajar teknologi informatika di UNS.", "Ketidakmampuan memproduksi kerajinan tradisional dalam kuantitas skala besar.", "Masalah perluasan jangkauan pasar ekspor serta persaingan ketat sistem perdagangan digital internasional.", "Mahalnya biaya sewa gedung kantor inkubasi Solo Technopark (STP).", "Tidak adanya dukungan kebijakan regulasi dari dinas pariwisata pemerintah daerah."], correctIndex: 2, explanation: "Pelaku industri kreatif Solo terhambat perluasan pasar ekspor dan persaingan ketat niaga digital global." },
+            { id: 98, block: 2, subtest: "Bahasa Indonesia", passageKey: "E", question: "Sinergi terpadu (kolaborasi) multi-sektor yang diusulkan penulis melibatkan kerja sama di antara...", options: ["Pengusaha retail modern dengan investor luar negeri di Solo Paragon Mall.", "Pemerintah kota, pelaku industri, akademisi kampus UNS Kentingan, serta asosiasi dagang.", "Komunitas seniman tradisional ISI Solo dengan pakar digital marketing luar kota.", "Mahasiswa fakultas ekonomi se-Indonesia dengan jaringan distributor e-commerce global.", "Dewan Kerajinan Nasional Daerah dengan importir bahan baku logam berkualitas tinggi."], correctIndex: 1, explanation: "Kolaborasi (triple helix) dijalin oleh Pemkot, industri, akademisi UNS, dan asosiasi dagang." },
+            { id: 99, block: 2, subtest: "Bahasa Indonesia", passageKey: "E", question: "Kata bercetak tebal 'memicu' memiliki makna kiasan asosiatif yang serupa dengan kata...", options: ["Menarik", "Menghentikan", "Menghambat", "Menstimulasi / Merangsang", "Mengurangi"], correctIndex: 3, explanation: "Memicu bermakna asosiatif menyulut, merangsang, atau menstimulasi lahirnya suatu gerakan/inovasi baru." },
+            { id: 100, block: 2, subtest: "Bahasa Indonesia", passageKey: "E", question: "Bentuk baku kata serapan dari istilah asing 'synergy' yang paling tepat menurut ejaan KBBI adalah...", options: ["Sinergy", "Sinergisme", "Sinergi", "Sinergisitas", "Bersinergi"], correctIndex: 2, explanation: "Kata serapan baku menurut KBBI adalah Sinergi." },
+
+            // Bahasa Inggris (101 - 120) - Diambil langsung dari PDF-mu tanpa duplikasi isi!
+            { id: 101, block: 2, subtest: "Bahasa Inggris", passageKey: "A", question: "What is the primary focus of Passage I?", options: ["The historical development of traditional memorization in elementary schools.", "The urgency of educational curriculum reform toward collaborative and project-based learning.", "The dominance of industrial automation in major international corporations.", "How to prepare high school students to pass university standardized entrance exams.", "The comparison between natural science research and social science research methods."], correctIndex: 1, explanation: "Focuses on shifting teaching models from static rote memorization to active project-based learning." },
+            { id: 102, block: 2, subtest: "Bahasa Inggris", passageKey: "A", question: "Based on the passage, what is the main disadvantage of standardized testing?", options: ["It requires expensive digital infrastructure to be operated properly.", "It fails to evaluate students' creative problem-solving skills demanded by the industry.", "It encourages students to skip theoretical lectures in classrooms.", "It is only suitable for students majoring in natural sciences.", "It cannot be used to compare the performance of different universities."], correctIndex: 1, explanation: "Standardized testing fails to assess the dynamic creative problem-solving capability needed in real-world professions." },
+            { id: 103, block: 2, subtest: "Bahasa Inggris", passageKey: "A", question: "The word 'pivotal' in the first sentence is closest in meaning to...", options: ["Minor", "Secondary", "Crucial", "Optional", "Ineffective"], correctIndex: 2, explanation: "Pivotal means central or key, so 'crucial' is the most accurate synonym." },
+            { id: 104, block: 2, subtest: "Bahasa Inggris", passageKey: "A", question: "According to the author, why is university curriculum reform considered an 'absolute necessity'?", options: ["To secure more financial donations from international organizations.", "To maintain the relevance of university graduates in the fast-paced era of industrial automation.", "To replace all lecturers with artificial intelligence software systems.", "To increase the duration of study for every undergraduate major.", "To allow universities to compete in sports and cultural tournaments."], correctIndex: 1, explanation: "Reform is compulsory to preserve human employment relevance against fast automation systems." },
+            { id: 105, block: 2, subtest: "Bahasa Inggris", passageKey: "A", question: "What does the pronoun 'they' in the third sentence of the first paragraph refer to?", options: ["Academic institutions", "Higher education frameworks", "Paradigms", "Students", "Global challenges"], correctIndex: 3, explanation: "The plural pronoun 'they' refers to 'students' participating in field research." },
+            { id: 106, block: 2, subtest: "Bahasa Inggris", passageKey: "B", question: "Which historical site is NOT mentioned in Passage II as part of the revitalization program?", options: ["Ngarsopuro night market", "Triwindu antique market", "Keraton Surakarta Palace", "Adi Soemarmo Train Station", "All of the above are mentioned"], correctIndex: 3, explanation: "Adi Soemarmo Station is a train transport terminal, not a historical tourism site in the text." },
+            { id: 107, block: 2, subtest: "Bahasa Inggris", passageKey: "B", question: "What is a potential negative impact of excessive commercial tourism in heritage areas?", options: ["Increasing the tax burden on hotel owners.", "Decreasing international flights to Solo's airport.", "Jeopardizing the authentic historical atmosphere and causing friction among local residents.", "Forcing traditional performers to migrate to other regions.", "Restricting local citizens from visiting their own historical palaces."], correctIndex: 2, explanation: "Unrestricted tourism can erode historical authenticity and cause local resident friction." },
+            { id: 108, block: 2, subtest: "Bahasa Inggris", passageKey: "B", question: "The word 'indigenous' in the third sentence is closest in meaning to...", options: ["Imported", "Modernized", "Native / Local", "Expensive", "Global"], correctIndex: 2, explanation: "Indigenous refers to native or local heritage Javanese performing arts." },
+            { id: 109, block: 2, subtest: "Bahasa Inggris", passageKey: "B", question: "Which of the following is proposed by the author to protect Solo's unique identity?", options: ["Expanding modern shopping centers in historical zones.", "Implementing local community-based tourism programs.", "Charging high ticket prices for international tourists.", "Closing down traditional culinary stalls.", "Forcing all local residents to learn foreign languages."], correctIndex: 1, explanation: "Advocates for 'local community-based tourism programs' as an empowerment tool." },
+            { id: 110, block: 2, subtest: "Bahasa Inggris", passageKey: "B", question: "What economic sectors in Solo are explicitly mentioned as beneficiaries of tourism development?", options: ["Aviation and train transportation.", "Traditional textile production and batik printing.", "Hotel occupancy and culinary sales.", "Information technology and electronic manufacturing.", "Agriculture and livestock trading."], correctIndex: 2, explanation: "Explicitly lists local hotel occupancy rates and culinary sales as regional beneficiaries." },
+            { id: 111, block: 2, subtest: "Bahasa Inggris", passageKey: "C", question: "What is the main objective of UNS green campus initiatives according to the text?", options: ["To achieve prestigious awards from the international community.", "To reduce carbon emissions, minimize waste, and foster a sustainable lifestyle.", "To commercialize eco-friendly technology products developed by engineering students.", "To ban all passenger vehicles from entering Kentingan campus entirely.", "To build expensive solar panel fields in every department building."], correctIndex: 1, explanation: "Initiatives aim to reduce carbon emissions, minimize waste, and encourage a sustainable student lifestyle." },
+            { id: 112, block: 2, subtest: "Bahasa Inggris", passageKey: "C", question: "Which green campus program is NOT mentioned as being implemented in Kentingan campus?", options: ["Eco-friendly transport", "Smart building energy systems", "Plastic-free zones", "Organic waste composting factories", "All programs above are mentioned"], correctIndex: 3, explanation: "composting factories are not cited in the green campus program of UNS." },
+            { id: 113, block: 2, subtest: "Bahasa Inggris", passageKey: "C", question: "According to the passage, why are policy regulations alone insufficient for the programs' success?", options: ["Because policy regulations are often ignored by the university's rectorate.", "Because the programs' success depends heavily on active student participation and behavioral changes.", "Because green technologies do not require political support.", "Because local residents outside campus object to the regulations.", "Because policy regulations are too expensive to be enforced."], correctIndex: 1, explanation: "Individual habit changes and student participation are key to ecological programs." },
+            { id: 114, block: 2, subtest: "Bahasa Inggris", passageKey: "C", question: "What is predicted to happen if the academic community lacks a deep personal commitment?", options: ["The university will lose its official academic accreditation.", "Green technology installations will produce insignificant results in combating climate change.", "Students will stage protests against green campus installations.", "Climate change will only worsen outside the campus area.", "Green campus programs will be immediately shut down by the government."], correctIndex: 1, explanation: "Without individual commitment from students and staff, installed tech will fail to produce significant results." },
+            { id: 115, block: 2, subtest: "Bahasa Inggris", passageKey: "C", question: "The word 'persistent' in the second paragraph is closest in meaning to...", options: ["Temporary", "Fast", "Continuous / Consistent", "Difficult", "Weak"], correctIndex: 2, explanation: "Persistent denotes holding firmly to an action; 'continuous' or 'consistent' is the closest match." },
+            { id: 116, block: 2, subtest: "Bahasa Inggris", passageKey: "D", question: "What is the main benefit of digital platforms for MSME owners according to Passage IV?", options: ["Getting direct financial loans from state-owned banks.", "Promoting products directly to global consumers and eliminating unnecessary intermediaries.", "Hiring cheaper international workers for their factories.", "Exempting their retail businesses from local government taxes.", "Mass-producing items using high-tech robotic automation."], correctIndex: 1, explanation: "Allows direct advertisement to global consumers and cuts out unnecessary middlemen." },
+            { id: 117, block: 2, subtest: "Bahasa Inggris", passageKey: "D", question: "What major obstacle do local MSME owners in Solo still face?", options: ["The high cost of shipping raw materials to Central Java.", "A severe shortage of local agricultural land.", "A lack of advanced digital literacy among business owners.", "Strict governmental bans on e-commerce transactions.", "Strong competition from large traditional markets in Solo."], correctIndex: 2, explanation: "MSME owners still face a prominent lack of advanced digital literacy." },
+            { id: 118, block: 2, subtest: "Bahasa Inggris", passageKey: "D", question: "Who collaborates with the local government to organize digital literacy workshops?", options: ["International e-commerce conglomerates.", "Academic experts from Universitas Sebelas Maret (UNS).", "Professional photographers from Solo's tourist agency.", "Managers of large traditional markets.", "Successful young entrepreneurs from Jakarta."], correctIndex: 1, explanation: "Notes the active collaboration of UNS scholars and experts with the local municipality." },
+            { id: 119, block: 2, subtest: "Bahasa Inggris", passageKey: "D", question: "What is the main purpose of the intensive training sessions mentioned in the text?", options: ["To evaluate the tax policies of Solo's municipal government.", "To empower local entrepreneurs and enhance their global competitiveness.", "To recruit more marketing lecturers for the university.", "To design new logos for traditional crafts.", "To calculate the annual financial profits of MSMEs."], correctIndex: 1, explanation: "Workshops aim to elevate technical proficiency and boost global competitiveness of local MSMEs." },
+            { id: 120, block: 2, subtest: "Bahasa Inggris", passageKey: "D", question: "The word 'gap' in the third paragraph is closest in meaning to...", options: ["Connection", "Bridge", "Difference / Disparity", "High cost", "Policy"], correctIndex: 2, explanation: "Gap refers to skills divide or disparity; hence 'difference' is the closest fit." },
+
+            // Penalaran Matematika (121 - 140) - Diambil langsung dari PDF-mu!
+            { id: 121, block: 2, subtest: "Penalaran Matematika", question: "Suatu seri angka sebagai berikut: 2, 4, 7, 11, 16, ... Angka selanjutnya adalah...", options: ["17, 18", "20, 22", "22, 29", "24, 30", "25, 32"], correctIndex: 2, explanation: "Pola: $+2, +3, +4, +5$. Berikutnya $+6$ dan $+7$ -> 22, 29." },
+            { id: 122, block: 2, subtest: "Penalaran Matematika", question: "Suatu seri angka sebagai berikut: 72, 69, 65, 60, ... Seri selanjutnya adalah...", options: ["54, 47", "55, 49", "54, 49", "56, 51", "53, 45"], correctIndex: 0, explanation: "Pola: $-3, -4, -5$. Berikutnya $-6$ dan $-7$ -> 54, 47." },
+            { id: 123, block: 2, subtest: "Penalaran Matematika", question: "Suatu seri angka sebagai berikut: 5, 6, 7, 5, 6, 7, 8, 5, 6, 7, 8, 9, ... Seri selanjutnya adalah...", options: ["5, 6", "7, 8", "8, 9", "10, 11", "5, 7"], correctIndex: 0, explanation: "Pola berulang: (5,6,7), (5,6,7,8), (5,6,7,8,9). Berikutnya mengulang siklus awal: 5, 6." },
+            { id: 124, block: 2, subtest: "Penalaran Matematika", question: "Suatu seri angka sebagai berikut: 34, 64, 128, 113, 124, 248, ... Seri selanjutnya adalah...", options: ["233, 244", "233, 466", "223, 234", "240, 480", "218, 229"], correctIndex: 0, explanation: "Pola: $+30, \\times 2, -15, +11, \\times 2$. Berikutnya $-15$ ($248-15=233$) dan $+11$ ($233+11=244$)." },
+            { id: 125, block: 2, subtest: "Penalaran Matematika", question: "Suatu seri angka sebagai berikut: 13, 26, 52, 60, 104, 77, 208, ... Dua angka berikutnya adalah...", options: ["94, 416", "84, 312", "94, 312", "104, 416", "114, 520"], correctIndex: 0, explanation: "Ganjil: $\\times 2$ konstan. Genap: $+34, +17$. Dua angka berikutnya adalah 94 dan 416." },
+            { id: 126, block: 2, subtest: "Penalaran Matematika", question: "Jika $x = 0,178 + 6,017 + 5,278925$ dan $y = 12$ manakah pernyataan yang benar?", options: ["$x > y$", "$x < y$", "$x = y$", "$x \\le y$", "Hubungan x dan y tidak dapat ditentukan"], correctIndex: 1, explanation: "x = 11,473925. Nilai y = 12. Maka x < y." },
+            { id: 127, block: 2, subtest: "Penalaran Matematika", question: "Jika $102x + 17y = 136$ maka nilai dari $66x + 11y$ adalah...", options: ["88", "-88", "44", "-44", "0"], correctIndex: 0, explanation: "Bagi ruas dengan 17 didapat $6x+y = 8$. Maka $66x+11y = 11(6x+y) = 88$." },
+            { id: 128, block: 2, subtest: "Penalaran Matematika", question: "Jika nilai $x$ terletak di antara $y$ and $z$, dan $z < x$, manakah pernyataan berikut yang benar?", options: ["$x > y$", "$x < y$", "$x = y$", "$y < z$", "Hubungan x dan y tidak dapat ditentukan"], correctIndex: 1, explanation: "Karena $x$ diapit $y$ dan $z$ dan $z < x$, urutannya wajib $z < x < y$, sehingga $x < y$." },
+            { id: 129, block: 2, subtest: "Penalaran Matematika", question: "Jika $p > 0$ dan $q < 0$, serta $x = p^2 + q^2$ dan $y = (p + q)^2$, manakah pernyataan berikut yang benar?", options: ["$x > y$", "$x < y$", "$x = y$", "$x \\le y$", "Hubungan x dan y tidak dapat ditentukan"], correctIndex: 0, explanation: "y = x + 2pq. Karena p positif & q negatif, maka 2pq bernilai negatif. Maka x > y." },
+            { id: 130, block: 2, subtest: "Penalaran Matematika", question: "Jika $q$ adalah sembarang bilangan real, dan $x = 3q^2 - 5$ serta $y = 2q^2 - 8$, manakah pernyataan berikut yang benar?", options: ["$x > y$", "$x < y$", "$x = y$", "$x \\le y$", "Hubungan x dan y tidak dapat ditentukan"], correctIndex: 0, explanation: "$x - y = q^2 + 3$. Karena $q^2 \\ge 0$, maka $q^2 + 3 > 0$, terbukti x > y." },
+            { id: 131, block: 2, subtest: "Penalaran Matematika", question: "Jika $x$ adalah berat total $p$ kotak yang masing-masing beratnya $q$ kg, dan $y$ adalah berat total $q$ kotak yang masing-masing beratnya $p$ kg, manakah pernyataan berikut yang benar?", options: ["$x > y$", "$x < y$", "$x = y$", "x dan y tidak dapat ditentukan hubungannya", "$x + y = p + q$"], correctIndex: 2, explanation: "x = pq. y = qp. Sifat komutatif menjamin x = y." },
+            { id: 132, block: 2, subtest: "Penalaran Matematika", question: "Diketahui $x = 96 \\times 33\\frac{1}{3}\\%$ dan $y = 224$ manakah pernyataan yang sesuai?", options: ["$y = 3x$", "$y = 4x$", "$y = 5x$", "$y = 6x$", "$y = 7x$"], correctIndex: 4, explanation: "x = 96 * 1/3 = 32. y/x = 224/32 = 7 -> y = 7x." },
+            { id: 133, block: 2, subtest: "Penalaran Matematika", question: "Dalam suatu kelas terdapat 265 siswa. Sebanyak 185 siswa mengikuti kegiatan ekstrakurikuler Basket, dan 220 siswa mengikuti Tenis Meja. Jika sebanyak 140 siswa mengikuti kedua ekstrakurikuler tersebut, berapa banyak siswa yang tidak mengikuti keduanya?", options: ["0 orang", "10 orang", "20 orang", "30 orang", "40 orang"], correctIndex: 0, explanation: "n(B U T) = 185 + 220 - 140 = 265. Yang tidak mengikuti: 265 - 265 = 0 orang." },
+            { id: 134, block: 2, subtest: "Penalaran Matematika", question: "Jika $A = \\frac{3}{4} + \\frac{1}{6}$ dan $B = \\frac{2}{3} + \\frac{1}{4}$ manakah pernyataan yang benar?", options: ["$A > B$", "$A < B$", "$A = B$", "$2A = 3B$", "Hubungan A dan B tidak dapat ditentukan"], correctIndex: 2, explanation: "A = 11/12. B = 11/12. Maka A = B." },
+            { id: 135, block: 2, subtest: "Penalaran Matematika", question: "Jika $3a+5=20$ maka nilai dari $6a - 2$ adalah...", options: ["28", "30", "26", "32", "18"], correctIndex: 2, explanation: "3a = 15 -> a = 5. Maka 6a - 2 = 6(5) - 2 = 26." },
+            { id: 136, block: 2, subtest: "Penalaran Matematika", question: "Sebuah mobil membutuhkan 5 liter bensin untuk menempuh jarak 60 km. Jika mobil tersebut diisi bensin sebanyak 12 liter, jarak yang dapat ditempuh adalah...", options: ["120 km", "144 km", "150 km", "160 km", "180 km"], correctIndex: 1, explanation: "(12 x 60) / 5 = 144 km." },
+            { id: 137, block: 2, subtest: "Penalaran Matematika", question: "Seorang pedagang membeli barang seharga Rp200.000,00. Jika ia ingin mendapatkan keuntungan sebesar 15%, maka harga jual barang tersebut adalah...", options: ["Rp215.000,00", "Rp220.000,00", "Rp225.000,00", "Rp230.000,00", "Rp240.000,00"], correctIndex: 3, explanation: "Laba = Rp 30.000. Harga jual = Rp 230.000." },
+            { id: 138, block: 2, subtest: "Penalaran Matematika", question: "Nilai rata-rata dari 5 data adalah 12. Jika ditambahkan satu data baru, nilai rata-ratanya menjadi 13. Nilai dari data baru tersebut adalah...", options: ["13", "15", "17", "18", "20"], correctIndex: 3, explanation: "Total 6 data (78) - total 5 data (60) = 18." },
+            { id: 139, block: 2, subtest: "Penalaran Matematika", question: "Sebuah dadu bermata enam dilempar sekali. Peluang munculnya mata dadu prima ganjil adalah...", options: ["1/6", "1/3", "1/2", "2/3", "5/6"], correctIndex: 1, explanation: "Prima ganjil = {3, 5} -> Peluang = 2/6 = 1/3." },
+            { id: 140, block: 2, subtest: "Penalaran Matematika", question: "Keliling sebuah persegi panjang adalah 40 cm. Jika panjangnya lebih 4 cm dari lebarnya, maka luas persegi panjang tersebut adalah...", options: ["84 cm²", "96 cm²", "100 cm²", "120 cm²", "144 cm²"], correctIndex: 1, explanation: "l = 8, p = 12. Luas = 96 cm^2." }
+        ];
+
+        // === ENGINE SYSTEMS ===
+        let activeBlock = 1;
+        let activeQuestions = [];
+        let activeQuestionIndex = 0;
+        let userAnswers = {}; // { questionId: selectedIndex }
+        let doubtfulQuestions = {}; // { questionId: boolean }
+        let timerInterval = null;
+        let timeLeft = 90 * 60; // 90 Menit per blok
+        let activeFilterSubtest = "all";
+        let timeElapsed = 0;
+        let elapsedInterval = null;
+
+        window.onload = function() {
+            lucide.createIcons();
+        };
+
+        function startSimulation() {
+            userAnswers = {};
+            doubtfulQuestions = {};
+            activeBlock = 1;
+            timeElapsed = 0;
+
+            document.getElementById('screen-landing').classList.add('hidden');
+            document.getElementById('screen-exam').classList.remove('hidden');
+
+            loadBlock(1);
+            startElapsedTracker();
+        }
+
+        function startElapsedTracker() {
+            if (elapsedInterval) clearInterval(elapsedInterval);
+            elapsedInterval = setInterval(() => {
+                timeElapsed++;
+            }, 1000);
+        }
+
+        function loadBlock(blockId) {
+            activeBlock = blockId;
+            activeFilterSubtest = "all";
+            timeLeft = 90 * 60; // 90 Menit
+
+            activeQuestions = QUESTIONS.filter(q => q.block === blockId);
+            activeQuestionIndex = 0;
+
+            if (blockId === 1) {
+                document.getElementById('current-block-badge').innerText = "Blok 1: TKDA";
+                document.getElementById('current-block-badge').className = "bg-amber-100 text-amber-800 text-xs font-bold px-3 py-1.5 rounded-full border border-amber-200";
+                document.getElementById('finish-block-btn-text').innerText = "Selesaikan Blok 1";
+                document.getElementById('subtest-selector-container').classList.add('hidden');
+                document.getElementById('navigation-hint-text').innerText = "Kamu bebas bolak-balik nomor selama masih berada di dalam Blok 1.";
+            } else {
+                document.getElementById('current-block-badge').innerText = "Blok 2: Penalaran & Literasi";
+                document.getElementById('current-block-badge').className = "bg-emerald-100 text-emerald-800 text-xs font-bold px-3 py-1.5 rounded-full border border-emerald-200";
+                document.getElementById('finish-block-btn-text').innerText = "Akhiri Ujian Tulis";
+                document.getElementById('subtest-selector-container').classList.remove('hidden');
+                document.getElementById('navigation-hint-text').innerText = "Blok 2 aktif. Gunakan filter subtes di bawah untuk mempermudah pengerjaan.";
+                updateSubtestSelectorUI();
+            }
+
+            startTimer();
+            renderQuestion();
+            renderNumberGrid();
+            updateStatsSummary();
+        }
+
+        function startTimer() {
+            if (timerInterval) clearInterval(timerInterval);
+            updateTimerDisplay();
+            timerInterval = setInterval(() => {
+                timeLeft--;
+                updateTimerDisplay();
+                if (timeLeft <= 0) {
+                    clearInterval(timerInterval);
+                    alertMessage("Waktu Habis", `Waktu pengerjaan Blok ${activeBlock} telah habis. Sistem menyimpan lembar jawab Anda secara otomatis.`, () => {
+                        forceSubmitBlock();
+                    });
+                }
+            }, 1000);
+        }
+
+        function updateTimerDisplay() {
+            const minutes = Math.floor(timeLeft / 60);
+            const seconds = timeLeft % 60;
+            const display = `${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`;
+            document.getElementById('exam-timer').innerText = display;
+
+            const timerContainer = document.getElementById('exam-timer').parentNode;
+            if (timeLeft < 300) {
+                timerContainer.className = "flex items-center space-x-2 bg-rose-600 text-white px-4 py-2 rounded-lg font-bold animate-pulse";
+            } else {
+                timerContainer.className = "flex items-center space-x-2 bg-rose-50 text-rose-600 px-4 py-2 rounded-lg font-bold border border-rose-100";
+            }
+        }
+
+        function updateSubtestSelectorUI() {
+            const btnIndo = document.getElementById('sub-filter-indo');
+            const btnIngg = document.getElementById('sub-filter-inggris');
+            const btnPm = document.getElementById('sub-filter-pm');
+
+            [btnIndo, btnIngg, btnPm].forEach(btn => {
+                btn.className = "text-left text-xs p-2.5 rounded-lg bg-white text-slate-600 border border-slate-200 font-semibold hover:bg-slate-50 transition";
+            });
+
+            if (activeFilterSubtest === "Bahasa Indonesia") {
+                btnIndo.className = "text-left text-xs p-2.5 rounded-lg bg-emerald-50 text-emerald-800 border border-emerald-300 font-bold transition";
+            } else if (activeFilterSubtest === "Bahasa Inggris") {
+                btnIngg.className = "text-left text-xs p-2.5 rounded-lg bg-emerald-50 text-emerald-800 border border-emerald-300 font-bold transition";
+            } else if (activeFilterSubtest === "Penalaran Matematika") {
+                btnPm.className = "text-left text-xs p-2.5 rounded-lg bg-emerald-50 text-emerald-800 border border-emerald-300 font-bold transition";
+            }
+        }
+
+        function switchSubtestFilter(subtestName) {
+            activeFilterSubtest = subtestName;
+            updateSubtestSelectorUI();
+
+            const targetIndex = activeQuestions.findIndex(q => q.subtest === subtestName);
+            if (targetIndex !== -1) {
+                activeQuestionIndex = targetIndex;
+                renderQuestion();
+                renderNumberGrid();
+            }
+        }
+
+        // === RENDERING ENGINE ===
+        function renderQuestion() {
+            if (activeQuestions.length === 0) return;
+            const q = activeQuestions[activeQuestionIndex];
+
+            document.getElementById('question-progress-text').innerText = `Soal ${activeQuestionIndex + 1} dari ${activeQuestions.length} (ID: ${q.id})`;
+            document.getElementById('subtest-inner-badge').innerText = q.subtest;
+
+            document.getElementById('exam-question-text').innerText = q.question;
+
+            // Passage Cerita Panjang
+            const passageContainer = document.getElementById('exam-passage-container');
+            if (q.passageKey && (PASSAGES_INDO[q.passageKey] || PASSAGES_ENG[q.passageKey])) {
+                document.getElementById('exam-passage-text').innerText = PASSAGES_INDO[q.passageKey] || PASSAGES_ENG[q.passageKey];
+                passageContainer.classList.remove('hidden');
+            } else {
+                passageContainer.classList.add('hidden');
+            }
+
+            // Rendering FIGURAL (Scribd Vector Re-Draws)
+            const diagContainer = document.getElementById('exam-diagram-container');
+            diagContainer.innerHTML = "";
+            if (q.diagramType) {
+                diagContainer.classList.remove('hidden');
+                renderFiguralScribdSVG(q.diagramType, diagContainer);
+            } else {
+                diagContainer.classList.add('hidden');
+            }
+
+            // Options
+            const optionsContainer = document.getElementById('exam-options-container');
+            optionsContainer.innerHTML = "";
+            q.options.forEach((opt, idx) => {
+                const isSelected = userAnswers[q.id] === idx;
+                const charCode = String.fromCharCode(65 + idx);
+
+                const btn = document.createElement('button');
+                btn.onclick = () => selectOption(idx);
+                btn.className = isSelected 
+                    ? "w-full text-left flex items-start space-x-3 p-4 rounded-xl border-2 border-indigo-600 bg-indigo-50/50 text-indigo-900 font-bold transition" 
+                    : "w-full text-left flex items-start space-x-3 p-4 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 transition";
+
+                btn.innerHTML = `
+                    <span class="${isSelected ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-500'} font-bold rounded-lg px-2.5 py-1 text-sm border border-slate-200">
+                        ${charCode}
+                    </span>
+                    <span class="text-sm md:text-base pt-0.5">${opt}</span>
+                `;
+                optionsContainer.appendChild(btn);
+            });
+
+            // Doubtful state
+            const btnDoubt = document.getElementById('btn-doubt');
+            const isDoubtful = doubtfulQuestions[q.id] === true;
+            if (isDoubtful) {
+                btnDoubt.className = "w-full sm:w-auto flex items-center justify-center space-x-2 px-5 py-3 rounded-xl border border-orange-400 bg-orange-500 text-white font-bold transition";
+                document.getElementById('doubt-text').innerText = "Ragu-Ragu (Aktif)";
+            } else {
+                btnDoubt.className = "w-full sm:w-auto flex items-center justify-center space-x-2 px-5 py-3 rounded-xl border border-orange-200 bg-orange-50 hover:bg-orange-100 text-orange-700 font-semibold transition";
+                document.getElementById('doubt-text').innerText = "Ragu-Ragu";
+            }
+
+            // ANTI-FREEZE KaTeX Try-Catch Guard
+            if (typeof renderMathInElement === 'function') {
+                try {
+                    renderMathInElement(document.getElementById('screen-exam'), {
+                        delimiters: [
+                            {left: "$$", right: "$$", display: true},
+                            {left: "$", right: "$", display: false}
+                        ]
+                    });
+                } catch (e) {
+                    console.warn("KaTeX render skipped safely to prevent freezing.", e);
+                }
+            }
+
+            document.getElementById('btn-prev').disabled = activeQuestionIndex === 0;
+            document.getElementById('btn-prev').style.opacity = activeQuestionIndex === 0 ? "0.5" : "1";
+        }
+
+        // === VEKTOR SVG GAMBAR SCRIBD ASLI ===
+        function renderFiguralScribdSVG(type, container) {
+            const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+            svg.setAttribute("viewBox", "0 0 340 120");
+            svg.setAttribute("class", "w-full max-w-sm border border-slate-200 bg-white rounded-xl shadow-sm p-3 h-36");
+
+            let markup = "";
+
+            if (type === "fig_scribd_1") {
+                // Silinder -> Lingkaran, Kubus -> ?
+                markup = `
+                    <ellipse cx="40" cy="60" rx="15" ry="30" fill="none" stroke="#1e293b" stroke-width="2" />
+                    <ellipse cx="40" cy="30" rx="15" ry="6" fill="#f1f5f9" stroke="#1e293b" stroke-width="2" />
+                    <text x="75" y="65" font-size="20" font-weight="bold" fill="#64748b">→</text>
+                    <circle cx="110" cy="60" r="18" fill="#e2e8f0" stroke="#1e293b" stroke-width="2" />
+                    <line x1="150" y1="20" x2="150" y2="100" stroke="#cbd5e1" stroke-dasharray="3" />
+                    <rect x="170" y="40" width="35" height="35" fill="none" stroke="#1e293b" stroke-width="2" />
+                    <polygon points="170,40 185,25 220,25 205,40" fill="#f1f5f9" stroke="#1e293b" stroke-width="2" />
+                    <polygon points="205,40 220,25 220,60 205,75" fill="#cbd5e1" stroke="#1e293b" stroke-width="2" />
+                    <text x="235" y="65" font-size="20" font-weight="bold" fill="#64748b">→</text>
+                    <rect x="270" y="40" width="35" height="35" fill="#3b82f6" fill-opacity="0.1" stroke="#3b82f6" stroke-width="3" />
+                    <text x="282" y="64" font-size="24" font-weight="bold" fill="#1e293b">?</text>
+                `;
+            } else if (type === "fig_scribd_2") {
+                // Segitiga siku arsir grid -> Segitiga siku arsir diagonal + 3 segitiga kecil
+                markup = `
+                    <rect x="10" y="10" width="60" height="90" fill="none" stroke="#1e293b" stroke-width="2" />
+                    <polygon points="20,20 20,80 55,80" fill="none" stroke="#1e293b" stroke-width="2" />
+                    <line x1="20" y1="40" x2="32" y2="40" stroke="#1e293b" />
+                    <line x1="20" y1="60" x2="43" y2="60" stroke="#1e293b" />
+                    <text x="80" y="60" font-size="20">→</text>
+                    <polygon points="120,20 120,80 155,80" fill="url(#stripes)" stroke="#1e293b" stroke-width="2" />
+                    <polygon points="165,30 165,40 170,40" fill="none" stroke="#1e293b" />
+                    <polygon points="165,50 165,60 170,60" fill="none" stroke="#1e293b" />
+                    <polygon points="165,70 165,80 170,80" fill="none" stroke="#1e293b" />
+                    <line x1="185" y1="10" x2="185" y2="110" stroke="#cbd5e1" stroke-dasharray="3" />
+                    <text x="200" y="60" font-size="15">=</text>
+                    <path d="M 230,50 A 20,20 0 0,1 250,80 L 230,80 Z" fill="none" stroke="#1e293b" stroke-width="2" />
+                    <text x="260" y="60" font-size="20">→</text>
+                    <text x="290" y="60" font-size="24" font-weight="bold">?</text>
+                `;
+            } else if (type === "fig_scribd_3") {
+                // Pentagon dengan lingkaran hitam -> pentagon dibalik
+                markup = `
+                    <polygon points="40,20 60,35 50,60 30,60 20,35" fill="none" stroke="#1e293b" stroke-width="2" />
+                    <circle cx="40" cy="45" r="5" fill="#1e293b" />
+                    <text x="75" y="60" font-size="20">→</text>
+                    <polygon points="110,20 130,35 120,60 100,60 90,35" fill="none" stroke="#1e293b" stroke-width="2" />
+                    <circle cx="110" cy="45" r="5" fill="none" stroke="#1e293b" stroke-width="1.5" />
+                    <line x1="150" y1="10" x2="150" y2="110" stroke="#cbd5e1" stroke-dasharray="3" />
+                    <text x="170" y="60" font-size="15">=</text>
+                    <path d="M 200,40 A 15,15 0 0,1 230,40 Z" fill="none" stroke="#1e293b" stroke-width="2" />
+                    <circle cx="215" cy="55" r="4" fill="#1e293b" />
+                    <text x="245" y="60" font-size="20">→</text>
+                    <text x="285" y="60" font-size="24" font-weight="bold">?</text>
+                `;
+            } else if (type === "fig_scribd_5") {
+                // Panah atas -> Panah kanan-kiri
+                markup = `
+                    <line x1="40" y1="80" x2="40" y2="30" stroke="#1e293b" stroke-width="3" />
+                    <polygon points="35,40 40,25 45,40" fill="#1e293b" />
+                    <text x="75" y="60" font-size="20">→</text>
+                    <line x1="110" y1="55" x2="170" y2="55" stroke="#1e293b" stroke-width="3" />
+                    <polygon points="120,50 105,55 120,60" fill="#1e293b" />
+                    <polygon points="160,50 175,55 160,60" fill="#1e293b" />
+                    <line x1="195" y1="10" x2="195" y2="110" stroke="#cbd5e1" stroke-dasharray="3" />
+                    <text x="210" y="60" font-size="15">=</text>
+                    <circle cx="250" cy="55" r="15" fill="none" stroke="#1e293b" stroke-width="2" />
+                    <line x1="250" y1="55" x2="250" y2="90" stroke="#1e293b" stroke-width="2" />
+                    <text x="275" y="60" font-size="20">→</text>
+                    <text x="305" y="60" font-size="24" font-weight="bold">?</text>
+                `;
+            } else if (type === "fig_scribd_7") {
+                // Tiga lingkaran -> F :: Empat lingkaran -> ?
+                markup = `
+                    <rect x="20" y="20" width="50" height="70" fill="none" stroke="#1e293b" stroke-width="2"/>
+                    <circle cx="45" cy="35" r="4" fill="#1e293b"/>
+                    <circle cx="35" cy="65" r="4" fill="#1e293b"/>
+                    <circle cx="55" cy="65" r="4" fill="#1e293b"/>
+                    <text x="85" y="60" font-size="18">→</text>
+                    <rect x="110" y="20" width="50" height="70" fill="none" stroke="#1e293b" stroke-width="2"/>
+                    <text x="125" y="65" font-size="36" font-weight="bold" fill="#1e293b">F</text>
+                    <line x1="180" y1="10" x2="180" y2="110" stroke="#cbd5e1" stroke-dasharray="3" />
+                    <text x="195" y="60" font-size="15">=</text>
+                    <circle cx="240" cy="35" r="4" fill="#1e293b"/>
+                    <circle cx="255" cy="35" r="4" fill="#1e293b"/>
+                    <circle cx="240" cy="55" r="4" fill="#1e293b"/>
+                    <circle cx="255" cy="55" r="4" fill="#1e293b"/>
+                    <text x="275" y="60" font-size="20">→</text>
+                    <text x="310" y="60" font-size="24" font-weight="bold">?</text>
+                `;
+            } else if (type === "fig_scribd_8") {
+                // Segitiga polos -> Segitiga setengah arsir
+                markup = `
+                    <polygon points="40,25 70,85 10,85" fill="none" stroke="#1e293b" stroke-width="2" />
+                    <text x="90" y="60" font-size="18">→</text>
+                    <polygon points="140,25 170,85 110,85" fill="none" stroke="#1e293b" stroke-width="2" />
+                    <polygon points="140,25 140,85 110,85" fill="#1e293b" />
+                    <line x1="195" y1="10" x2="195" y2="110" stroke="#cbd5e1" stroke-dasharray="3" />
+                    <text x="210" y="60" font-size="15">=</text>
+                    <rect x="235" y="30" width="45" height="45" fill="none" stroke="#1e293b" stroke-width="2" />
+                    <text x="290" y="60" font-size="20">→</text>
+                    <text x="315" y="60" font-size="24" font-weight="bold">?</text>
+                `;
+            } else if (type === "fig_scribd_12") {
+                // Jaring Matrix T-Shape
+                markup = `
+                    <line x1="20" y1="50" x2="80" y2="50" stroke="#1e293b" stroke-width="2" />
+                    <line x1="50" y1="20" x2="50" y2="80" stroke="#1e293b" stroke-width="2" />
+                    <text x="100" y="60" font-size="18">+</text>
+                    <line x1="130" y1="50" x2="190" y2="50" stroke="#1e293b" stroke-width="2" />
+                    <text x="210" y="60" font-size="18">=</text>
+                    <text x="250" y="60" font-size="24" font-weight="bold">?</text>
+                `;
+            } else if (type === "fig_scribd_14") {
+                // Huruf Matrix
+                markup = `
+                    <rect x="10" y="10" width="160" height="100" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+                    <text x="30" y="40" font-size="18" font-weight="bold">L</text>
+                    <text x="80" y="40" font-size="18" font-weight="bold">N</text>
+                    <text x="130" y="40" font-size="18" font-weight="bold">W</text>
+                    <text x="30" y="70" font-size="18" font-weight="bold">T</text>
+                    <text x="80" y="70" font-size="18" font-weight="bold">H</text>
+                    <text x="130" y="70" font-size="18" font-weight="bold">E</text>
+                    <text x="30" y="100" font-size="18" font-weight="bold">X</text>
+                    <text x="80" y="100" font-size="18" font-weight="bold">F</text>
+                    <text x="130" y="100" font-size="22" font-weight="bold" fill="#3b82f6">?</text>
+                `;
+            } else {
+                // Default fallback visual representation
+                markup = `
+                    <rect x="20" y="20" width="80" height="80" fill="none" stroke="#1e293b" stroke-width="2" />
+                    <circle cx="60" cy="60" r="25" fill="#3b82f6" fill-opacity="0.1" stroke="#3b82f6" stroke-width="3" />
+                    <line x1="120" y1="60" x2="160" y2="60" stroke="#94a3b8" stroke-width="2" />
+                    <text x="180" y="65" font-size="24" font-weight="bold" fill="#1e293b">?</text>
+                `;
+            }
+
+            svg.innerHTML = `
+                <defs>
+                    <pattern id="stripes" width="4" height="4" patternUnits="userSpaceOnUse">
+                        <line x1="0" y1="4" x2="4" y2="0" stroke="#475569" stroke-width="1" />
+                    </pattern>
+                </defs>
+                ${markup}
+            `;
+            container.appendChild(svg);
+        }
+
+        // === ANSWER LOGIC ===
+        function selectOption(index) {
+            const q = QUESTIONS[activeQuestionIndex];
+            userAnswers[q.id] = index;
+            renderQuestion();
+            renderNumberGrid();
+            updateStatsSummary();
+        }
+
+        function toggleDoubtful() {
+            const q = QUESTIONS[activeQuestionIndex];
+            doubtfulQuestions[q.id] = !doubtfulQuestions[q.id];
+            renderQuestion();
+            renderNumberGrid();
+            updateStatsSummary();
+        }
+
+        function nextQuestion() {
+            if (activeQuestionIndex < activeQuestions.length - 1) {
+                activeQuestionIndex++;
+                renderQuestion();
+                renderNumberGrid();
+            } else {
+                finishBlockPrompt();
+            }
+        }
+
+        function prevQuestion() {
+            if (activeQuestionIndex > 0) {
+                activeQuestionIndex--;
+                renderQuestion();
+                renderNumberGrid();
+            }
+        }
+
+        function jumpToQuestion(index) {
+            activeQuestionIndex = index;
+            renderQuestion();
+            renderNumberGrid();
+        }
+
+        function renderNumberGrid() {
+            const gridContainer = document.getElementById('number-grid');
+            gridContainer.innerHTML = "";
+
+            activeQuestions.forEach((q, idx) => {
+                const isCurrent = idx === activeQuestionIndex;
+                const isAnswered = userAnswers[q.id] !== undefined;
+                const isDoubtful = doubtfulQuestions[q.id] === true;
+
+                const cell = document.createElement('button');
+                cell.onclick = () => jumpToQuestion(idx);
+
+                let styleClass = "h-10 w-full rounded-lg font-bold text-xs flex items-center justify-center border transition transform active:scale-95 ";
+                if (isCurrent) {
+                    styleClass += "border-indigo-600 bg-indigo-600 text-white shadow-md shadow-indigo-100 ring-2 ring-indigo-200";
+                } else if (isDoubtful) {
+                    styleClass += "border-orange-400 bg-orange-400 text-white shadow-sm";
+                } else if (isAnswered) {
+                    styleClass += "border-emerald-500 bg-emerald-50 text-emerald-800 font-bold";
+                } else {
+                    styleClass += "border-slate-200 bg-white text-slate-600 hover:bg-slate-50";
+                }
+
+                cell.className = styleClass;
+                cell.innerText = q.id;
+                gridContainer.appendChild(cell);
+            });
+        }
+
+        function updateStatsSummary() {
+            let answered = 0;
+            let doubtful = 0;
+
+            activeQuestions.forEach(q => {
+                if (userAnswers[q.id] !== undefined) answered++;
+                if (doubtfulQuestions[q.id] === true) doubtful++;
+            });
+
+            document.getElementById('status-done-count').innerText = answered;
+            document.getElementById('status-doubt-count').innerText = doubtful;
+            document.getElementById('status-remaining-count').innerText = activeQuestions.length - answered;
+        }
+
+        // === EXAM CONTROL SYSTEMS ===
+        function finishBlockPrompt() {
+            const answeredCount = activeQuestions.filter(q => userAnswers[q.id] !== undefined).length;
+            const unanswered = activeQuestions.length - answeredCount;
+
+            const title = activeBlock === 1 ? "Kirim Blok 1 (TKDA)?" : "Kirim Jawaban Akhir?";
+            let message = `Kamu telah menyelesaikan <strong>${answeredCount} dari ${activeQuestions.length} soal</strong>. `;
+            if (unanswered > 0) {
+                message += `<br><span class="text-rose-600 font-extrabold">Perhatian: Masih ada ${unanswered} soal kosong belum terjawab!</span>`;
+            }
+            message += activeBlock === 1 
+                ? "<br><br>Setelah berpindah ke Blok 2, kamu tidak bisa lagi membuka dan mengubah lembar jawaban Blok 1." 
+                : "<br><br>Apakah kamu yakin ingin menyelesaikan tryout ini dan melihat analisis pembahasan komprehensif?";
+
+            alertConfirm(title, message, () => {
+                forceSubmitBlock();
+            });
+        }
+
+        function forceSubmitBlock() {
+            if (activeBlock === 1) {
+                clearInterval(timerInterval);
+                loadBlock(2);
+            } else {
+                clearInterval(timerInterval);
+                if (elapsedInterval) clearInterval(elapsedInterval);
+                submitFinalExam();
+            }
+        }
+
+        function submitFinalExam() {
+            document.getElementById('screen-exam').classList.add('hidden');
+            document.getElementById('screen-result').classList.remove('hidden');
+
+            evaluatePerformance();
+        }
+
+        // === UTBK / IRT PROPORTIONAL SCORING SYSTEM ===
+        function evaluatePerformance() {
+            let totalCorrect = 0;
+            let subtestCorrect = { "TKDA Verbal": 0, "TKDA Numerik": 0, "TKDA Figural": 0, "Bahasa Indonesia": 0, "Bahasa Inggris": 0, "Penalaran Matematika": 0 };
+            let subtestTotals = { "TKDA Verbal": 30, "TKDA Numerik": 20, "TKDA Figural": 20, "Bahasa Indonesia": 30, "Bahasa Inggris": 20, "Penalaran Matematika": 20 };
+
+            QUESTIONS.forEach(q => {
+                const isCorrect = userAnswers[q.id] === q.correctIndex;
+                if (isCorrect) {
+                    totalCorrect++;
+                    subtestCorrect[q.subtest]++;
+                }
+            });
+
+            // Simulasi Estimasi Nilai IRT UTBK Skala (300 s.d. 1000)
+            const baseScore = 300; 
+            const maxAddScore = 700;
+            const accuracy = totalCorrect / QUESTIONS.length; 
+            
+            // Bobot subtes
+            const wVerbal = (subtestCorrect["TKDA Verbal"] / subtestTotals["TKDA Verbal"]) * 0.15;
+            const wNumerik = (subtestCorrect["TKDA Numerik"] / subtestTotals["TKDA Numerik"]) * 0.15;
+            const wFigural = (subtestCorrect["TKDA Figural"] / subtestTotals["TKDA Figural"]) * 0.15;
+            const wIndo = (subtestCorrect["Bahasa Indonesia"] / subtestTotals["Bahasa Indonesia"]) * 0.15;
+            const wIngg = (subtestCorrect["Bahasa Inggris"] / subtestTotals["Bahasa Inggris"]) * 0.20;
+            const wMath = (subtestCorrect["Penalaran Matematika"] / subtestTotals["Penalaran Matematika"]) * 0.20;
+
+            const weightedPercent = wVerbal + wNumerik + wFigural + wIndo + wIngg + wMath;
+            const scaledScore = baseScore + Math.round(weightedPercent * maxAddScore);
+
+            document.getElementById('result-average-score').innerText = scaledScore;
+            document.getElementById('result-correct-count').innerText = totalCorrect;
+
+            const totalAccuracy = Math.round(accuracy * 100);
+            document.getElementById('result-accuracy-percent').innerText = `${totalAccuracy}%`;
+            document.getElementById('result-accuracy-bar').style.width = `${totalAccuracy}%`;
+
+            const minsElapsed = Math.ceil(timeElapsed / 60);
+            document.getElementById('result-time-taken').innerText = `${minsElapsed} Menit`;
+
+            // Badge Kelulusan
+            const passedIndicator = document.getElementById('result-passed-indicator');
+            if (scaledScore >= 650) {
+                passedIndicator.innerText = "Sangat Berpeluang Lolos Kedokteran/Teknik UNS Solo";
+                passedIndicator.className = "bg-green-500 bg-opacity-30 text-green-100 px-3 py-1 rounded-full text-xs font-bold animate-pulse";
+            } else if (scaledScore >= 520) {
+                passedIndicator.innerText = "Peluang Lolos Sedang di Jurusan Saintek/Soshum UNS";
+                passedIndicator.className = "bg-amber-500 bg-opacity-30 text-amber-100 px-3 py-1 rounded-full text-xs font-bold";
+            } else {
+                passedIndicator.innerText = "Perlu Tingkatkan Latihan Soal Mandiri";
+                passedIndicator.className = "bg-rose-50 bg-opacity-30 text-rose-100 px-3 py-1 rounded-full text-xs font-bold";
+            }
+
+            renderSubtestBreakdownCards(subtestCorrect, subtestTotals);
+            renderReviewPembahasanList();
+        }
+
+        function renderSubtestBreakdownCards(correctObj, totalsObj) {
+            const container = document.getElementById('result-subtest-breakdown');
+            container.innerHTML = "";
+
+            const subtests = [
+                { name: "TKDA Verbal", block: 1, label: "Verbal (Blok 1)" },
+                { name: "TKDA Numerik", block: 1, label: "Numerik (Blok 1)" },
+                { name: "TKDA Figural", block: 1, label: "Figural (Blok 1)" },
+                { name: "Bahasa Indonesia", block: 2, label: "B. Indonesia (Blok 2)" },
+                { name: "Bahasa Inggris", block: 2, label: "B. Inggris (Blok 2)" },
+                { name: "Penalaran Matematika", block: 2, label: "P. Matematika (Blok 2)" }
+            ];
+
+            subtests.forEach(sub => {
+                const correct = correctObj[sub.name] || 0;
+                const total = totalsObj[sub.name] || 1;
+                const acc = Math.round((correct / total) * 100);
+
+                const card = document.createElement('div');
+                card.className = "bg-white border border-slate-200 p-4 rounded-xl flex flex-col justify-between";
+                card.innerHTML = `
+                    <div class="flex justify-between items-center mb-1">
+                        <span class="font-bold text-slate-800 text-xs">${sub.label}</span>
+                        <span class="text-[10px] font-bold px-2 py-0.5 rounded-full ${sub.block === 1 ? 'bg-amber-100 text-amber-800' : 'bg-emerald-100 text-emerald-800'}">
+                            Blok ${sub.block}
+                        </span>
+                    </div>
+                    <div class="flex items-baseline space-x-1 mt-2">
+                        <span class="text-2xl font-extrabold text-slate-800">${correct}</span>
+                        <span class="text-slate-400">/</span>
+                        <span class="text-slate-500 text-xs">${total} Benar</span>
+                    </div>
+                    <div class="w-full bg-slate-100 h-1.5 rounded-full mt-3">
+                        <div class="bg-indigo-600 h-1.5 rounded-full" style="width: ${acc}%"></div>
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        function renderReviewPembahasanList() {
+            const container = document.getElementById('review-list-container');
+            container.innerHTML = "";
+
+            const filterVal = document.getElementById('review-filter').value;
+
+            QUESTIONS.forEach(q => {
+                const answer = userAnswers[q.id];
+                const isCorrect = answer === q.correctIndex;
+                const isUnanswered = answer === undefined;
+
+                if (filterVal === "correct" && !isCorrect) return;
+                if (filterVal === "wrong" && (isCorrect || isUnanswered)) return;
+
+                const div = document.createElement('div');
+                div.className = "bg-white border border-slate-200 rounded-xl p-5 md:p-6 shadow-sm";
+
+                let statusBadge = "";
+                if (isUnanswered) {
+                    statusBadge = `<span class="bg-slate-100 text-slate-600 text-xs font-bold px-2.5 py-1 rounded-full border border-slate-200">Kosong</span>`;
+                } else if (isCorrect) {
+                    statusBadge = `<span class="bg-green-100 text-green-800 text-xs font-bold px-2.5 py-1 rounded-full border border-green-200">Benar</span>`;
+                } else {
+                    statusBadge = `<span class="bg-rose-100 text-rose-800 text-xs font-bold px-2.5 py-1 rounded-full border border-rose-200">Salah</span>`;
+                }
+
+                const optionsReview = q.options.map((opt, oIdx) => {
+                    const char = String.fromCharCode(65 + oIdx);
+                    let optStyle = "p-3 rounded-lg text-xs md:text-sm flex items-start space-x-2 border ";
+
+                    if (oIdx === q.correctIndex) {
+                        optStyle += "bg-green-50 border-green-300 text-green-950 font-bold";
+                    } else if (answer === oIdx) {
+                        optStyle += "bg-rose-50 border-rose-300 text-rose-950";
+                    } else {
+                        optStyle += "bg-slate-50 border-slate-100 text-slate-600";
+                    }
+
+                    return `
+                        <div class="${optStyle}">
+                            <span class="font-extrabold border border-slate-200 px-1.5 py-0.2 rounded-md bg-white text-xs">${char}</span>
+                            <span class="pt-0.5">${opt}</span>
+                        </div>
+                    `;
+                }).join("");
+
+                div.innerHTML = `
+                    <div class="flex justify-between items-center border-b border-slate-100 pb-3 mb-4">
+                        <div class="flex items-center space-x-2">
+                            <span class="font-black text-slate-800 text-sm md:text-base">Nomor ${q.id}</span>
+                            <span class="text-xs bg-indigo-50 text-indigo-700 font-bold px-2.5 py-1 rounded-full">${q.subtest}</span>
+                        </div>
+                        ${statusBadge}
+                    </div>
+
+                    ${q.passageKey && (PASSAGES_INDO[q.passageKey] || PASSAGES_ENG[q.passageKey]) ? `
+                        <div class="mb-4 bg-slate-50 p-4 border border-slate-100 rounded-lg text-xs leading-relaxed max-h-[150px] overflow-y-auto custom-scrollbar whitespace-pre-wrap text-slate-500 font-semibold">
+                            <strong>Referensi Wacana:</strong><br>${PASSAGES_INDO[q.passageKey] || PASSAGES_ENG[q.passageKey]}
+                        </div>
+                    ` : ""}
+
+                    <p class="text-slate-800 font-extrabold text-sm md:text-base mb-4 leading-relaxed whitespace-pre-wrap">${q.question}</p>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mb-4">
+                        ${optionsReview}
+                    </div>
+
+                    <div class="bg-indigo-50/50 p-4 rounded-xl border border-indigo-100 text-xs md:text-sm">
+                        <strong class="text-indigo-900 block mb-1">Analisis Pembahasan:</strong>
+                        <p class="text-indigo-950 leading-relaxed whitespace-pre-wrap">${q.explanation || 'Pembahasan terstruktur belum disertakan.'}</p>
+                    </div>
+                `;
+                container.appendChild(div);
+            });
+
+            // KaTeX Compile
+            if (typeof renderMathInElement === 'function') {
+                try {
+                    renderMathInElement(container, {
+                        delimiters: [
+                            {left: "$$", right: "$$", display: true},
+                            {left: "$", right: "$", display: false}
+                        ]
+                    });
+                } catch (e) {
+                    console.warn("Review KaTeX bypassed.", e);
+                }
+            }
+        }
+
+        function filterReview() {
+            renderReviewPembahasanList();
+        }
+
+        function restartSimulation() {
+            startSimulation();
+        }
+
+        function goToLandingPage() {
+            document.getElementById('screen-result').classList.add('hidden');
+            document.getElementById('screen-landing').classList.remove('hidden');
+        }
+
+        // === HELPER MODALS ===
+        function alertConfirm(title, message, callback) {
+            const modal = document.getElementById('custom-confirm-modal');
+            document.getElementById('confirm-title').innerText = title;
+            document.getElementById('confirm-message').innerHTML = message;
+            modal.classList.remove('hidden');
+
+            const btnCancel = document.getElementById('confirm-btn-cancel');
+            const btnAction = document.getElementById('confirm-btn-action');
+
+            btnCancel.onclick = () => modal.classList.add('hidden');
+            btnAction.onclick = () => {
+                modal.classList.add('hidden');
+                callback();
+            };
+        }
+
+        function alertMessage(title, message, callback) {
+            const modal = document.getElementById('custom-confirm-modal');
+            document.getElementById('confirm-title').innerText = title;
+            document.getElementById('confirm-message').innerHTML = message;
+            modal.classList.remove('hidden');
+
+            const btnCancel = document.getElementById('confirm-btn-cancel');
+            const btnAction = document.getElementById('confirm-btn-action');
+
+            btnCancel.onclick = () => {
+                modal.classList.add('hidden');
+                callback();
+            };
+            btnAction.onclick = () => {
+                modal.classList.add('hidden');
+                callback();
+            };
+        }
+    </script>
+</body>
+</html>
